@@ -35,7 +35,7 @@ The following sections summarise all the possible changes and their impact on th
 
 ## Sling Models
 **Backwards compatible changes:**
-* any change that would increase the `PATCH` or the `MINOR` version of the API is guaranteed to work with the older version of the components; such examples are adding new `default` [3] methods to the API interfaces or adding new constants; custom implementations of the API should not be affected by these additions to the API, since all the interfaces are explicitly marked as `@ConsumerType` [4]; `default` methods can be added if and only if their usage in the HTL scripts do not generate incompatible changes
+* any change that would increase the `PATCH` or the `MINOR` version of the API is guaranteed to work with the older version of the components; such examples are adding new `default` [3] methods to the API interfaces or adding new constants; custom implementations of the API should not be affected by these additions to the API, due to the use of `default` methods; `default` methods can be added if and only if their usage in the HTL scripts do not generate incompatible changes
 
 **Incompatible changes:**
 * any change that would increase the `MAJOR` version of the API, such as: changing method signatures, adding non-`default` methods, changing constant values, removing methods, removing constants, removing interfaces or API classes; this would break all consumers
