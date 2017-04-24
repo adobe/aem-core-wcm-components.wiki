@@ -1,0 +1,54 @@
+The AEM Core WCM Components employ two mechanisms for versioning. On one hand, since their logic is based on Sling Models [0], the components' Java API follows the semantic versioning guidelines [1][2]. However, since the markup of these components also represents an API, the components' scripts are also versioned, through their resource path and `sling:resourceType` values. For example, version [1.0.2](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/releases/tag/core.wcm.components.all-1.0.2) of the Core Components provides version 1 of the Image Component. Its resource type is therefore `core/wcm/components/image/v1/image`. This allows backwards compatible markup changes to be applied directly to this content structure, while incompatible changes would generate a new version of the component.
+
+The following sections summarise all the possible changes and their impact on the components, allowing you to also understand what customisations are possible and guaranteed to still work in case you upgrade your project components.
+
+## HTL scripts and templates
+**Backwards compatible changes:**
+
+* adding new optional parameters to an HTL template, as long as the template's rendering does not require a change of the CSS selectors, or does not modify the markup's semantics
+
+**Incompatible changes:**
+* switching the used Sling model
+* adding new HTL scripts to the component's structure
+* removing HTL templates or removing previously used parameters;
+* changing the rendering logic of a template, that would require either CSS selectors change or that generates a semantic change of the markup
+
+
+## HTML markup
+**Backwards compatible changes:**
+* adding new markup/nodes that would not require a change of CSS selectors, or does not modify the markup's semantics
+* adding new attributes
+
+**Incompatible changes:**
+* adding new markup that requires new CSS selectors in order for the previous functionality to work correctly
+* removing existing markup/nodes
+* removing existing attributes
+
+
+## CSS selectors
+**Backwards compatible changes:**
+* adding new classes
+* adding IDs
+
+**Incompatible changes:**
+* removing previously used classes or IDs
+
+## Sling Models
+**Backwards compatible changes:**
+* any change that would increase the `PATCH` or the `MINOR` version of the API is guaranteed to work with the older version of the components; such examples are adding new `default` [3] methods to the API interfaces or adding new constants; custom implementations of the API should not be affected by these additions to the API, since all the interfaces are explicitly marked as `@ConsumerType` [4]; `default` methods can be added if and only if their usage in the HTL scripts do not generate incompatible changes
+
+**Incompatible changes:**
+* any change that would increase the `MAJOR` version of the API, such as: changing method signatures, adding non-`default` methods, changing constant values, removing methods, removing constants, removing interfaces or API classes; this would break all consumers
+
+## How to perform backwards compatible customisations at the project level
+A project relying on the AEM Core WCM Components should never directly use these components, but rather rely on the Proxy-Component Pattern. This means that each project should create a parallel and project-specific structure of the Core Components, by employing the `sling:resourceSuperType` property. The advantages are that customisations can then be performed directly on these proxy structures, if needed, and also that it would multiple projects hosted on the same AEM version to use their own specific version of the components.
+
+Custom implementations of the Sling Models are possible, and implementors should just bind the models' implementations to the proxy resource types - for more details check https://sling.apache.org/documentation/bundles/models.html#associating-a-model-class-with-a-resource-type-since-130.
+
+HTL scripts can be overridden in these proxy locations, as long as the changes are backwards compatible - see the above sections.
+
+[0] - https://sling.apache.org/documentation/bundles/models.html  
+[1] - http://semver.org/   
+[2] - https://www.osgi.org/wp-content/uploads/SemanticVersioning.pdf  
+[3] - https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html  
+[4] - https://osgi.org/javadoc/r6/annotation/org/osgi/annotation/versioning/ConsumerType.html
