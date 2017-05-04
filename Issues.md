@@ -1,5 +1,3 @@
-# Issues
-
 ## Model Interfaces API versioning
 
 **Current problem**: major API changes cannot be handled in the same bundle, when we want to provide the interfaces for multiple major versions
