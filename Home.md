@@ -10,6 +10,7 @@ Adobe is currently working on following enhancements and new components:
 
 * Navigation component
 * Language Switch component
+* Quick Search component
 * Extend all Core Components with a styles chooser (via tab in dialog)
 
 
