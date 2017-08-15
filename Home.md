@@ -5,7 +5,7 @@
 
 ## Roadmap
 
-Adobe is providing work-in-progress components as technical preview. Please see the development branch.
+Adobe is providing work-in-progress components as technical preview. The components are found in the Sandbox folder. Please see the development branch.
 
 * Navigation component
 * Language Navigation/Switch component
