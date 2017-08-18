@@ -14,3 +14,4 @@ Adobe is providing work-in-progress components as technical preview. The compone
 Further, Adobe is currently working on following enhancements and new components:
 
 * Quick Search component
+* Teaser component
