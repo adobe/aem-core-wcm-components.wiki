@@ -15,3 +15,4 @@ Further, Adobe is currently working on following enhancements and new components
 
 * Quick Search component
 * Teaser component
+* Improved API output when requested with .model.json
