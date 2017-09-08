@@ -1,3 +1,5 @@
+# Core Components
+
 ## Get Started
 
 * [Tutorial to build a new site using the Core Components](https://helpx.adobe.com/experience-manager/kt/sites/using/getting-started-wknd-tutorial-develop.html)
