@@ -63,7 +63,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
   * allow to list any URL (not only cq:Pages)
 * **Form** - enhancement
   * action to post JSON
-  * support link type
   * various smaller enhancements/fixes
 * **Form validation** - new feature
   * client &amp; server
