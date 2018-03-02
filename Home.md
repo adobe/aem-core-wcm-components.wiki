@@ -76,4 +76,4 @@ Keep in mind that based on feedback, the priorities can shift and different item
 * **Page header/footer** - new component
 * **Tabs/Accordion** - new component
 * **Modal** - new component
-* **AMP** - new feature
+* **AMP (Accelerated Mobile Pages) output per component** - new feature
