@@ -6,7 +6,6 @@ The following sections summarise all the possible changes and their impact on th
 
 ## HTL Scripts and Templates
 **Backwards compatible changes:**
-
 * adding new optional parameters to an HTL template, as long as the template's rendering does not require a change of the CSS selectors, or does not modify the markup's semantics
 
 **Incompatible changes:**
@@ -38,6 +37,14 @@ The following sections summarise all the possible changes and their impact on th
 ## Sling Models
 **Backwards compatible changes:**
 * any change that would increase the `PATCH` or the `MINOR` version of the API is guaranteed to work with the older version of the components; such examples are adding new `default` [3] methods to the API interfaces or adding new constants; custom implementations of the API should not be affected by these additions to the API, due to the use of `default` methods; `default` methods can be added if and only if their usage in the HTL scripts does not generate incompatible changes
+
+## JSON Representation
+**Backwards incompatible changes:**
+* removing properties
+* changing the data type of existing properties
+
+**Backward compatible changes:**
+* adding properties
 
 **Incompatible changes:**
 * any change that would increase the `MAJOR` version of the API, such as: changing method signatures, adding non-`default` methods, changing constant values, removing methods, removing constants, removing interfaces or API classes; this would break all consumers
