@@ -43,11 +43,11 @@ The following sections summarise all the possible changes and their impact on th
 
 ## JSON Representation
 **Backwards compatible changes:**
-* removing properties
-* changing the data type of existing properties
+* adding properties
 
 **Incompatible changes:**
-* adding properties
+* removing properties
+* changing the data type of existing properties
 
 ## How to Perform Backwards Compatible Customisations at the Project Level
 A project relying on the AEM Core WCM Components should never directly use these components, but rather rely on the [Proxy-Component Pattern](https://docs.adobe.com/docs/en/aem/6-3/develop/components/core-components/guidelines.html#Proxy%20Component%20Pattern). This means that each project should create a parallel and project-specific structure of the Core Components, by employing the `sling:resourceSuperType` property. The advantages are that customisations can then be performed directly on these proxy structures, if needed, and also that it would allow multiple projects hosted on the same AEM version to use their own specific version of the components.
