@@ -38,6 +38,9 @@ The following sections summarise all the possible changes and their impact on th
 **Backwards compatible changes:**
 * any change that would increase the `PATCH` or the `MINOR` version of the API is guaranteed to work with the older version of the components; such examples are adding new `default` [3] methods to the API interfaces or adding new constants; custom implementations of the API should not be affected by these additions to the API, due to the use of `default` methods; `default` methods can be added if and only if their usage in the HTL scripts does not generate incompatible changes
 
+**Incompatible changes:**
+* any change that would increase the `MAJOR` version of the API, such as: changing method signatures, adding non-`default` methods, changing constant values, removing methods, removing constants, removing interfaces or API classes; this would break all consumers
+
 ## JSON Representation
 **Backwards incompatible changes:**
 * removing properties
@@ -45,9 +48,6 @@ The following sections summarise all the possible changes and their impact on th
 
 **Backward compatible changes:**
 * adding properties
-
-**Incompatible changes:**
-* any change that would increase the `MAJOR` version of the API, such as: changing method signatures, adding non-`default` methods, changing constant values, removing methods, removing constants, removing interfaces or API classes; this would break all consumers
 
 ## How to Perform Backwards Compatible Customisations at the Project Level
 A project relying on the AEM Core WCM Components should never directly use these components, but rather rely on the [Proxy-Component Pattern](https://docs.adobe.com/docs/en/aem/6-3/develop/components/core-components/guidelines.html#Proxy%20Component%20Pattern). This means that each project should create a parallel and project-specific structure of the Core Components, by employing the `sling:resourceSuperType` property. The advantages are that customisations can then be performed directly on these proxy structures, if needed, and also that it would allow multiple projects hosted on the same AEM version to use their own specific version of the components.
