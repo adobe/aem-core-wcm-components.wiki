@@ -42,11 +42,11 @@ The following sections summarise all the possible changes and their impact on th
 * any change that would increase the `MAJOR` version of the API, such as: changing method signatures, adding non-`default` methods, changing constant values, removing methods, removing constants, removing interfaces or API classes; this would break all consumers
 
 ## JSON Representation
-**Backwards incompatible changes:**
+**Backwards compatible changes:**
 * removing properties
 * changing the data type of existing properties
 
-**Backward compatible changes:**
+**Incompatible changes:**
 * adding properties
 
 ## How to Perform Backwards Compatible Customisations at the Project Level
