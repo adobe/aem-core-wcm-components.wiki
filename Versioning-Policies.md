@@ -52,12 +52,20 @@ The following sections summarise all the possible changes and their impact on th
 ## How to Perform Backwards Compatible Customisations at the Project Level
 A project relying on the AEM Core WCM Components should never directly use these components, but rather rely on the [Proxy-Component Pattern](https://docs.adobe.com/docs/en/aem/6-3/develop/components/core-components/guidelines.html#Proxy%20Component%20Pattern). This means that each project should create a parallel and project-specific structure of the Core Components, by employing the `sling:resourceSuperType` property. The advantages are that customisations can then be performed directly on these proxy structures, if needed, and also that it would allow multiple projects hosted on the same AEM version to use their own specific version of the components.
 
-Custom implementations of the Sling Models are possible, and implementors should just bind the models' implementations to the proxy resource types - for more details check https://sling.apache.org/documentation/bundles/models.html#associating-a-model-class-with-a-resource-type-since-130.
-
 HTL scripts can be overridden in these proxy locations, as long as the changes are backwards compatible - see the above sections.
 
+The Core Components' logic is implemented with Sling Models, using the `adapter` [5] pattern. This allows defining an interface for providing the contract, while the implementation remains private.
+
+Furthermore, the provided implementations are associated to a resource type [6], allowing the reuse of the model for inheriting resource types (via the `sling:resourceSuperType` property).
+
+Custom implementations of the Sling Models are possible, and implementors should just bind the models' implementations to the proxy resource types [6]. In some cases, a custom implementation needs to partially change the behaviour of a model. For this scenario, the `delegate` pattern can be used, through Via Types [7].
+
+----
 [0] - https://sling.apache.org/documentation/bundles/models.html  
 [1] - http://semver.org/   
 [2] - https://www.osgi.org/wp-content/uploads/SemanticVersioning.pdf  
 [3] - https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html  
 [4] - https://osgi.org/javadoc/r6/annotation/org/osgi/annotation/versioning/ConsumerType.html
+[5] - https://sling.apache.org/documentation/bundles/models.html#specifying-an-alternate-adapter-class-since-110
+[6] - https://sling.apache.org/documentation/bundles/models.html#associating-a-model-class-with-a-resource-type-since-130
+[7] - https://sling.apache.org/documentation/bundles/models.html#via-types-since-api-134-implementation-140
