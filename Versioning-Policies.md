@@ -65,7 +65,7 @@ Custom implementations of the Sling Models are possible, and implementors should
 [1] - http://semver.org/   
 [2] - https://www.osgi.org/wp-content/uploads/SemanticVersioning.pdf  
 [3] - https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html  
-[4] - https://osgi.org/javadoc/r6/annotation/org/osgi/annotation/versioning/ConsumerType.html
-[5] - https://sling.apache.org/documentation/bundles/models.html#specifying-an-alternate-adapter-class-since-110
-[6] - https://sling.apache.org/documentation/bundles/models.html#associating-a-model-class-with-a-resource-type-since-130
-[7] - https://sling.apache.org/documentation/bundles/models.html#via-types-since-api-134-implementation-140
+[4] - https://osgi.org/javadoc/r6/annotation/org/osgi/annotation/versioning/ConsumerType.html  
+[5] - https://sling.apache.org/documentation/bundles/models.html#specifying-an-alternate-adapter-class-since-110  
+[6] - https://sling.apache.org/documentation/bundles/models.html#associating-a-model-class-with-a-resource-type-since-130  
+[7] - https://sling.apache.org/documentation/bundles/models.html#via-types-since-api-134-implementation-140  
