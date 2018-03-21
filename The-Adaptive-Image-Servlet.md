@@ -28,7 +28,7 @@ The URLs to which the `AdaptiveImageServlet` is bound have the following pattern
     expected value, the servlet will redirect the request to the correct URL
 
 ## Operations
-The following operations, listed in the order in which they're actually applied, can be executed to an image:
+The following operations, listed in the order in which they're actually applied, can be executed on an image:
 
 1. cropping - based on the value of the `com.day.cq.commons.ImageResource#PN_IMAGE_CROP` property on the image resource; the value of
 this property is a CSV list, defining two sets of (x, y) coordinates for the cropping rectangle;
