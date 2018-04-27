@@ -13,6 +13,8 @@
 Adobe is providing work-in-progress components as technical preview. The components are found in the Sandbox folder. Please see the [`development`](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development) branch.
 
 * **[Teaser](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/teaser/v1/teaser)** – a link to a different page with an image and some text.
+* Image SVG support
+* Image map support
 
 ### Ordered Backlog 
 
@@ -25,10 +27,10 @@ Keep in mind that based on feedback, the priorities can shift and different item
   * image flipping support brought back
   * asset tracking data attribute
   * SVG support
-* **Link** - new component
-  * link/CTA
 * **Carousel** - new component
   * implemented as list of teaser components
+* **Link** - new component
+  * link/CTA
 * **Page** - enhancement
   * extends the new base product page component
   * allows to configure redirection target
