@@ -2,15 +2,15 @@
 
 ## Get Started
 
-* [Tutorial to build a new site using the Core Components](https://helpx.adobe.com/experience-manager/kt/sites/using/getting-started-wknd-tutorial-develop.html)
-* AEM product documentation of Core Components
+* [Tutorial for building a new site using the Core Components](https://helpx.adobe.com/experience-manager/kt/sites/using/getting-started-wknd-tutorial-develop.html)
+* AEM product documentation of the Core Components
   * [Author documentation](https://docs.adobe.com/docs/en/aem/6-3/author/page-authoring/default-components/core-components.html)
   * [Developer documentation](https://docs.adobe.com/docs/en/aem/6-3/develop/components/core-components.html)
 * [adaptTo() 2017 presentation of the Core Components (incl. video recording)](https://adapt.to/2017/en/schedule/extensible-components-with-sling-models-and-htl.html)
 
 ## Roadmap
 
-Adobe is providing work-in-progress components as technical preview. The components are found in the Sandbox folder. Please see the [`development`](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development) branch.
+Adobe is providing work-in-progress components as a technical preview. The components are found in the Sandbox folder. Please see the [`development`](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development) branch.
 
 * **[Teaser](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/teaser/v1/teaser)** – a link to a different page with an image and some text.
 * Image SVG support
@@ -18,7 +18,7 @@ Adobe is providing work-in-progress components as technical preview. The compone
 
 ### Ordered Backlog 
 
-Keep in mind that based on feedback, the priorities can shift and different items than planned here might get worked on.
+Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
 * **Teaser** - new component
   * link/CTA(s) + title + text + image
@@ -49,7 +49,7 @@ Keep in mind that based on feedback, the priorities can shift and different item
   * to include external content
 * **Download** - new component
   * to download documents/files
-* **Table of content** - new component
+* **Table of contents** - new component
   * nested list of title components with anchor support
 * **Language navigation** - enhancement
   * provide variants of how to list the tree
