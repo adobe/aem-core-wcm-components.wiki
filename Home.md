@@ -12,23 +12,16 @@
 
 Adobe is providing work-in-progress components as a technical preview. The components are found in the Sandbox folder. Please see the [`development`](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development) branch.
 
-* **[Teaser](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/teaser/v1/teaser)** – a link to a different page with an image and some text.
+* **[Teaser](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/teaser/v1/teaser)** – a link to a different page with optionally a title, an image, some text, and multiple CTA.
 * Image SVG support
-* Image map support
+* Image map support in relative units
 
 ### Ordered Backlog 
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
-* **Teaser** - new component
-  * link/CTA(s) + title + text + image
-* **Image** - enhancement
-  * image map support brought back
-  * image flipping support brought back
-  * asset tracking data attribute
-  * SVG support
-* **Carousel** - new component
-  * implemented as list of teaser components
+* **[Carousel](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/issues/188)** - new component
+  * implemented as list of Teaser components
 * **Link** - new component
   * link/CTA
 * **Page** - enhancement
