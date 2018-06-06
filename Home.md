@@ -27,8 +27,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
 * **Link** - new component
   * link/CTA
 * **Page** - enhancement
-  * extends the new base product page component
-  * allows to configure redirection target
   * allows to define a page image (in addition to the thumbnail)
   * image + teaser components to default to the page image when defined
 * **Title** - enhancement
