@@ -16,12 +16,12 @@ Adobe is providing work-in-progress components as a technical preview. The compo
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
-* **[Carousel](#188)** - new component
-* **[Download](#217)** - new component
-* **[Video](#218)** - new component
-* **[Social Media](#219)** - new component
-* **[Form validation](#56)** - new feature
-* **[Form show/hide](#19)** - new feature
+* **[Carousel](../../issues/188)** - new component
+* **[Download](../../issues/217)** - new component
+* **[Video](../../issues/218)** - new component
+* **[Social Media](../../issues/219)** - new component
+* **[Form validation](../../issues/56)** - new feature
+* **[Form show/hide](../../issues/19)** - new feature
 * **Form** - enhancement
   * action to post JSON
   * various smaller enhancements/fixes
