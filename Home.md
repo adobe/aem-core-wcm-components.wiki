@@ -12,12 +12,6 @@
 
 Adobe is providing work-in-progress components as a technical preview. The components are found in the Sandbox folder. Please see the [`development`](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development) branch.
 
-### Current Sprint
-
-* **[Teaser](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/teaser/v1/teaser)** – a link to a different page with optionally a title, an image, some text, and multiple CTA.
-* Image SVG support
-* Image map support in relative units
-
 ### Ordered Backlog 
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
@@ -26,6 +20,11 @@ Keep in mind that based on feedback, the priorities can shift and different item
 * **[Download](#217)** - new component
 * **[Video](#218)** - new component
 * **[Social Media](#219)** - new component
+* **[Form validation](#56)** - new feature
+* **[Form show/hide](#19)** - new feature
+* **Form** - enhancement
+  * action to post JSON
+  * various smaller enhancements/fixes
 * **Page** - enhancement
   * allows to define a page image (in addition to the thumbnail)
   * image + teaser components to default to the page image when defined
@@ -47,14 +46,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
   * quick win: mostly trivial
 * **List** - enhancement
   * allow to list any URL (not only cq:Pages)
-* **Form** - enhancement
-  * action to post JSON
-  * various smaller enhancements/fixes
-* **Form validation** - new feature
-  * client &amp; server
-  * configurable &amp; extensible
-* **Form show/hide** - new feature
-  * configurable rules to show-hide
 * **Form upload** - new component
 * **Form multi-field** - new component
 * **Form captcha** - new component
