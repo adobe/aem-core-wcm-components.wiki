@@ -49,7 +49,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
 * **Form upload** - new component
 * **Form multi-field** - new component
 * **Form captcha** - new component
-* **Video** - new component
 * **Page header/footer** - new component
 * **Tabs/Accordion** - new component
 * **Modal** - new component
