@@ -22,10 +22,10 @@ Adobe is providing work-in-progress components as a technical preview. The compo
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
-* **[Carousel](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/issues/188)** - new component
-  * implemented as list of Teaser components
-* **Link** - new component
-  * link/CTA
+* **[Carousel](#188)** - new component
+* **[Download](#217)** - new component
+* **[Video](#218)** - new component
+* **[Social Media](#219)** - new component
 * **Page** - enhancement
   * allows to define a page image (in addition to the thumbnail)
   * image + teaser components to default to the page image when defined
@@ -38,10 +38,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
   * unified parsys
   * optional responsive layout
   * optional content inheritance
-* **Embed** - new component
-  * to include external content
-* **Download** - new component
-  * to download documents/files
 * **Table of contents** - new component
   * nested list of title components with anchor support
 * **Language navigation** - enhancement
