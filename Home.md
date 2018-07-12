@@ -8,6 +8,13 @@
   * [Developer documentation](https://docs.adobe.com/docs/en/aem/6-3/develop/components/core-components.html)
 * [adaptTo() 2017 presentation of the Core Components (incl. video recording)](https://adapt.to/2017/en/schedule/extensible-components-with-sling-models-and-htl.html)
 
+## Get Involved
+
+* Checkout the Roadmap below, and for the top items, tell us about your needs and requirements.
+* Subscribe to the [Component Round Table](https://gabrielwalt.typeform.com/to/aKeZS6) to participate in sessions about the components.
+* If anything is preventing you from being able to use a component, or if it has missing features or bugs, then please open an issue describing what you'd expect.
+* To contribute, we welcome very much pull requests. If your contribution represents a larger effort, then please create an issue upfront to make sure that we agree on the intent, in order to avoid rejections of contributions because of disagreeing views.
+
 ## Roadmap
 
 Adobe is providing work-in-progress components as a technical preview. The components are found in the Sandbox folder. Please see the [`development`](https://github.com/Adobe-Marketing-Cloud/aem-core-wcm-components/tree/development) branch.
