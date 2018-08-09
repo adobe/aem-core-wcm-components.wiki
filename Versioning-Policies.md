@@ -72,7 +72,7 @@ The Core Components' logic is implemented with Sling Models, using the `adapter`
 
 Furthermore, the provided implementations are associated to a resource type [6], allowing the reuse of the model for inheriting resource types (via the `sling:resourceSuperType` property).
 
-Custom implementations of the Sling Models are possible, and implementors should just bind the models' implementations to the proxy resource types [6]. In some cases, a custom implementation needs to partially change the behaviour of a model. For this scenario, the [`delegate`](../Delegation-Pattern-for-Sling-Models) pattern can be used, through Via Types [7].
+Custom implementations of the Sling Models are possible, and implementors should just bind the models' implementations to the proxy resource types [6]. In some cases, a custom implementation needs to partially change the behaviour of a model. For this scenario, the [`delegate`](../wiki/Delegation-Pattern-for-Sling-Models) pattern can be used, through Via Types [7].
 
 ----
 [0] - https://sling.apache.org/documentation/bundles/models.html  
