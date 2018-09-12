@@ -23,8 +23,8 @@ Adobe is providing work-in-progress components as a technical preview. The compo
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
-* **[Carousel](../tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/carousel/v1/carousel)** - new component
-* **[Tabs/Accordion](../issues/275)** - new component
+* **[Carousel](../tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/carousel/v1/carousel)** - new component ready to try in sandbox
+* **[Tabs/Accordion](../tree/development/content/src/content/jcr_root/apps/core/wcm/sandbox/components/tabs/v1/tabs)** - new component ready to try in sandbox
 * **[Download](../issues/217)** - new component
 * **[Video](../issues/218)** - new component
 * **[Social Media](../issues/219)** - new component
