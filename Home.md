@@ -6,6 +6,7 @@
 * AEM product documentation of the Core Components
   * [Author documentation](https://docs.adobe.com/docs/en/aem/6-3/author/page-authoring/default-components/core-components.html)
   * [Developer documentation](https://docs.adobe.com/docs/en/aem/6-3/develop/components/core-components.html)
+* [adaptTo() 2018 hands-on lab: Bootstrapping website development with Sling Models and HTL using Core Components](https://adapt.to/2018/en/schedule/bootstrapping-website-development-with-sling-models-and-htl-using-core-components.html)
 * [adaptTo() 2017 presentation of the Core Components (incl. video recording)](https://adapt.to/2017/en/schedule/extensible-components-with-sling-models-and-htl.html)
 
 ## Get Involved
