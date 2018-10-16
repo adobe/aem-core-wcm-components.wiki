@@ -37,7 +37,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
   * image + teaser components to default to the page image when defined
 * **Title** - enhancement
   * support anchor links
-  * allow the title itself to link somewhere
 * **General** - enhancement
   * externalization of URLs in JSON
 * **Container** - new component
