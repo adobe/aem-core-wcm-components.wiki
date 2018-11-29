@@ -24,8 +24,9 @@ Adobe is providing work-in-progress components as a technical preview. Please se
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
-* **[Content Fragment List](../issues/340)**
-* **[Download](../issues/217)** - new component, in RTC
+* **[Content Fragment List](../issues/340)** - new component, in development
+* **[Download](../issues/217)** - new component, in development
+* **[Separator](../issues/368)** - new component, in development
 * **[Video](../issues/218)** - new component, in RTC
 * **[Social Media](../issues/219)** - new component, in RTC
 * **[Form validation](../issues/56)** - new feature
@@ -49,8 +50,6 @@ Keep in mind that based on feedback, the priorities can shift and different item
 * **Language navigation** - enhancement
   * provide variants of how to list the tree
   * allow to skip the 1st level of pages
-* **Separator** - new component
-  * quick win: mostly trivial
 * **List** - enhancement
   * allow to list any URL (not only cq:Pages)
 * **Form upload** - new component
