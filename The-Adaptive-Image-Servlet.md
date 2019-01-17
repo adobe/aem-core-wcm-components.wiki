@@ -9,8 +9,8 @@ subnode, that was uploaded directly to the component node.
 ## Servlet properties
 Out of the box, the `AdaptiveImageServlet` comes with the following configurations:
 
-* `sling.servlet.resourceTypes=["core/wcm/components/image"]`, `sling.servlet.selectors=["img"]`, `sling.servlet.extenions=["jpg","jpeg","png","gif"]` - for the Core Image v1 URLs
-* `sling.servlet.resourceTypes=["core/wcm/components/image", "cq/Page"]`, `sling.servlet.selectors=["coreimg"]`, `sling.servlet.extenions=["jpg","jpeg","png","gif"]` - for the Core Image v2 URLs
+* `sling.servlet.resourceTypes=["core/wcm/components/image"]`, `sling.servlet.selectors=["img"]`, `sling.servlet.extensions=["jpg","jpeg","png","gif"]` - for the Core Image v1 URLs
+* `sling.servlet.resourceTypes=["core/wcm/components/image", "cq/Page"]`, `sling.servlet.selectors=["coreimg"]`, `sling.servlet.extensions=["jpg","jpeg","png","gif"]` - for the Core Image v2 URLs
 
 For more details about the servlet's configurations, check the `AdaptiveImageServletMappingConfigurationFactory` OSGi configuration
 factory in the configuration console (`/system/console/configMgr`).
