@@ -19,13 +19,12 @@ factory in the configuration console (`/system/console/configMgr`).
 The URLs to which the `AdaptiveImageServlet` is bound have the following pattern:
 
 ```
-/content/<project_path>/<page_path>/<component_path>/<component_name>.<configured selectors>.<width>.<configured extension>/<timestamp>.<configured extension>
+/content/<project_path>/<page_path>/<component_path>/<component_name>.<configured selectors>.<quality>.<width>.<configured extension>/<timestamp>.<configured extension>
 ```
 
-  * `<width>` defines the client requested width, which is compared against the widths defined by an image's content policy configuration;
-  when this selector is not present, the servlet will resize images to the default resize width, without overscaling;
-  * `<timestamp>` defines the last modification date of the currently rendered Image Component; when this suffix is missing or not the
-    expected value, the servlet will redirect the request to the correct URL
+  * `<quality>` defines the image quality for JPEGs (0 lowest quality / size to 100 highest quality / size). Default value is 82.
+  * `<width>` defines the client requested width, which is compared against the widths defined by an image's content policy configuration. When this selector is not present, the servlet will resize images to the default resize width, without overscaling.
+  * `<timestamp>` defines the last modification date of the currently rendered Image Component; when this suffix is missing or not the expected value, the servlet will redirect the request to the correct URL.
 
 ## Operations
 The following operations, listed in the order in which they're actually applied, can be executed on an image:
