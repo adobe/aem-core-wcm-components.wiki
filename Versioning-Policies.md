@@ -13,6 +13,7 @@ The following sections summarise all the possible changes and their impact on th
 * adding new HTL scripts to the component's structure
 * removing HTL templates or removing previously used parameters;
 * changing the rendering logic of a template, that would require either a CSS selectors change or that generates a semantic change of the markup
+* adding new properties to the Sling model and using them in the HTL scripts; has the potential breaking customer code if they only override the Sling model and not the HTL scripts
 
 
 ## HTML Markup
