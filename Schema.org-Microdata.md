@@ -11,16 +11,16 @@ The [Image Component](https://github.com/adobe/aem-core-wcm-components/blob/mast
 ```
 
 Resulting in the following Schema:
-* **@type** ImageObject
+* **@type** `ImageObject`
 * **contentUrl** `https://mysite.com/rio.jpg`
-* **caption** First day in Brazil!
+* **caption** `First day in Brazil`
 
 #### When to use Schema.org Microdata
-For most components, there won't be a schema suitable for the markup that is produced. Common uses cases include creative works, events, people and places.
+Common Schema use-cases include creative works, events, people and places. For many components, there won't be a schema suitable for the markup that is produced. 
 
-For new components, check the [Schema.org schemas](https://schema.org/docs/schemas.html) for a suitable schema.
+For new components, check the [Schema.org schemas](https://schema.org/docs/schemas.html) list.
 
-For components already using a schema, check if there are any suitable additional properties - [ImageObject](https://schema.org/ImageObject) for the Image Component example.
+For components already using a schema (e.g. [ImageObject](https://schema.org/ImageObject) in the Image Component example), check for any additional properties that may be applied.
 
 #### Verifying Microdata
 The Google [Structured Data Testing Tool](http://www.google.com/webmasters/tools/richsnippets) is a great tool for verifying the microdata from a markup snippet or page URL. 
