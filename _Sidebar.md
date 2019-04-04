@@ -13,4 +13,4 @@
 #### Conventions
 
 * [Schema.org Microdata](schema.org-microdata)
-* [CSS](css-coding-guidelines)
+* [CSS](css-coding-conventions)
