@@ -5,8 +5,7 @@
 #### Which Components Use BEM?
 The latest Core Component versions use the BEM class naming scheme. To check if a component is using BEM have a look at the README.md file of a component version you're interested in and look for a BEM Description section. 
 
-#### When Should I Use BEM?
-All new components or features should employ BEM.
+All new components or features employ BEM.
 
 #### BEM 101
 
