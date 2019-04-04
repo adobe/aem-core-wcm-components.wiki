@@ -2,7 +2,7 @@ Where relevant, component markup should be annotated with [Schema.org vocabulary
 
 #### Example
 
-The [Image Component](https://github.com/adobe/aem-core-wcm-components/blob/master/content/src/content/jcr_root/apps/core/wcm/components/image/v2/image/image.html) uses Schema.org vocabulary. It produces a markup similar to the below:
+The [Image Component](https://github.com/adobe/aem-core-wcm-components/blob/master/content/src/content/jcr_root/apps/core/wcm/components/image/v2/image/image.html) uses Schema.org vocabulary. It produces a markup similar to:
 ```
 <div itemscope="" itemtype="http://schema.org/ImageObject">
   <img src="rio.jpg" itemprop="contentUrl" alt="Sunset at Rio De Janeiro airport" title="Finally landed in Brazil">
