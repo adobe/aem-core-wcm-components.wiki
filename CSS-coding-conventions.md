@@ -1,6 +1,6 @@
 ## BEM
 
-[BEM](http://getbem.com/) is a methodology used in Core Components that helps to create reusable components through a CSS class naming convention that makes front-end code semantic, easier to read, understandable and maintainable.
+[BEM](http://getbem.com/) is a methodology used in Core Components that helps to create reusable components through a CSS class naming convention. It makes front-end code semantic, easier to read, understandable and maintainable.
 
 #### Which Components Use BEM?
 The latest Core Component versions use the BEM class naming scheme. To check if a component is using BEM have a look at the README.md file of a component version you're interested in and look for a BEM Description section. 
