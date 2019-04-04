@@ -11,8 +11,8 @@ All new components or features should employ BEM.
 #### BEM 101
 
 * **Block** - An independent entity that has meaning on its own and represents a UI section. For example, a navigation, list, tabs or form. A web interface is represented as a hierarchical collection of blocks. Example: `cmp-tabs`
-* **Element** - Part of a block, to which it's tied semantically and functionally. An element has no meaning outside of the block it belongs to. For example, a navigation item, list item, tab panel or form field. An element doesn't have to be mapped 1:1 to a HTML element. Example: `cmp-tabs__tabpanel`
-* **Modifier** - Flags set on either blocks or elements, to defined properties or states (i.e. to change appearance or behaviour). Example: `cmp-tabs__tabpanel--active`
+* **Element** - Part of a block, to which it's tied semantically and functionally. An element has no meaning outside of the block it belongs to. For example, a navigation item, list item, tab panel or form field. Example: `cmp-tabs__tabpanel`
+* **Modifier** - Flags set on either blocks or elements, to define properties or states (i.e. to change appearance or behavior). Example: `cmp-tabs__tabpanel--active`
 
 #### BEM Example
 
