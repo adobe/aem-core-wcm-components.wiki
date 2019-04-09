@@ -1,4 +1,4 @@
-Style guide for Core Component edit and policy dialogs.
+Style guide for the edit and policy dialogs used in the Adobe Experience Manager Core Components.
 
 ## General 
 * Use Coral 3 (`granite/ui/components/coral/foundation/...`) Granite component resources types. Do not use Coral 2 (`granite/ui/components/foundation/...`) Granite component resource types.
