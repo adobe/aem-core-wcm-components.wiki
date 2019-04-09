@@ -1,5 +1,10 @@
 Style guide for the edit and policy dialogs used in the Adobe Experience Manager Core Components.
 
+### Contents
+* [General](#general)
+* [Content XML](#content-xml)
+* [Form Fields](#form-fields)
+
 ## General 
 * Use Coral 3 (`granite/ui/components/coral/foundation/...`) Granite component resources types. Do not use Coral 2 (`granite/ui/components/foundation/...`) Granite component resource types.
 * A Fixed Columns (`granite/ui/components/coral/foundation/fixedcolumns`) Granite component should be used to wrap all form fields. This ensures the width of the components is contained in full screen mode and they don't stretch to full width.
@@ -31,5 +36,7 @@ Style guide for the edit and policy dialogs used in the Adobe Experience Manager
 * The Field Description should provide additional information not communicated in the Field Label.
 * The Field Description should not simply repeat the Field Label text.
 * The Field Description should use Sentence Case [0].
+
+***
 
 [0] - [Case Converter](https://convertcase.net/)
