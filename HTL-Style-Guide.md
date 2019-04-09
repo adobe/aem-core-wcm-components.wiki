@@ -1,0 +1,96 @@
+Style guide for [HTL](https://docs.adobe.com/content/help/en/experience-manager-htl/using/getting-started/getting-started.html), the HTML templating language used in the Adobe Experience Manager Core Components.
+
+### Contents
+* [Comments](#comments)
+* [Block Statements](#block-statements)
+* [Expression Language](#expression-language)
+
+## Comments
+
+#### Prefer HTL comments over HTML comments
+HTML comments are rendered in the final markup, so unless there is a specific need, HTL comments are always preferred.
+```
+<!-- Don't use HTML comments -->
+
+<!--/* Do use HTL comments */-->
+```
+
+## Block Statements
+
+Style guide for [HTL Block Statements](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
+
+#### Don't use sly elements unless necessary
+
+```html
+<!--/* Instead of */-->
+<sly data-sly-test.title="${component.title}">
+  <h1>${title}</h1>
+</sly>
+
+<!--/* Use */-->
+<h1 data-sly-test.title="${component.title}">${title}</h1>
+```
+
+#### Don't use a self-closing sly element. 
+Rather than `<sly/>`, use `<sly></sly>`, as the `sly` element is neither a void nor foreign element. See [html5 start tags](https://www.w3.org/TR/html5/syntax.html#start-tags).
+
+#### Prefer data-sly-repeat over data-sly-list
+Use `data-sly-repeat` over `data-sly-list`, in order to avoid creating unnecessary `sly` tags. 
+
+```html
+<!--/* Instead of */-->
+<sly data-sly-list.child="${container.children}">
+  <div data-sly-resource="${child}"></div>
+</sly>
+ 
+<!--/* Use */-->
+<div data-sly-repeat.child="${container.children}" data-sly-resource="${child}"></div>
+```
+
+#### Re-use data-sly-test variables
+If a `data-sly-test` is used multiple times, define a variable and re-use it, for performance reasons.
+```html
+<!--/* Instead of */-->
+<h1 data-sly-test="${component.textEnabled}">${component.title}</h1>
+    ...
+<p data-sly-test="${component.textEnabled}">${component.description}<p>
+
+<!--/* Use */-->
+<h1 data-sly-test.textEnabled="${component.textEnabled}">${component.title}</h1>
+   ...
+<p data-sly-test="${textEnabled}">${component.description}<p>
+```
+
+## Expression Language
+
+Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
+
+#### Simplify String expressions involving the ternary operator
+
+```html
+<!--/* Instead of */-->
+<div class="${cssClass ? cssClass : 'my-class'}"></div>
+
+<!--/* Use */-->
+<div class="${cssClass || 'my-class'}"></div>
+```
+
+#### Simplify String expressions based on a test
+
+```html
+<!--/* Instead of */-->
+<div data-sly-test=“{image.titleAsPopup}” title="${image.title}”>
+
+<!--/* Use */-->
+<div title="${image.titleAsPopup && image.title}”>
+```
+
+#### Prefer the extension option for links over a hardcoded extension
+
+```html
+<!--/* Instead of */-->
+<a href="${component.link}.html"></a>
+
+<!--/* Use */-->
+<a href="${component.link @ extension='html'}"></a>
+```
