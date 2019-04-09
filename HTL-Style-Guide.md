@@ -61,6 +61,17 @@ If a `data-sly-test` is used multiple times, define a variable and re-use it, fo
 <p data-sly-test="${textEnabled}">${component.description}<p>
 ```
 
+#### Place HTL Block Statements Before Regular HTML Attributes
+Defining HTL block statements first means that variables are available for use in the regular HTML attributes, and that block statements (particularly `data-sly-test`, `data-sly-list` and `data-sly-repeat`) statements are prominent.
+
+```html
+<!--/* Instead of */-->
+<h1 class="cmp-component__title" data-sly-test="${component.title}">${component.title}</h1>
+
+<!--/* Use */-->
+<h1 data-sly-test="${component.title}" class="cmp-component__title">${component.title}</h1>
+```
+
 ## Expression Language
 
 Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
