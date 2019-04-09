@@ -12,5 +12,6 @@
 
 #### Conventions
 
-* [Schema.org Microdata](schema.org-microdata)
 * [CSS](css-coding-conventions)
+* [Dialogs](dialogs)
+* [Schema.org Microdata](schema.org-microdata)
