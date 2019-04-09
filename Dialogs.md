@@ -1,11 +1,11 @@
 ## General 
-* Use Coral 3 (`granite/ui/components/coral/foundation/...`) Granite component resources types only. Do not use Coral 2 (`granite/ui/components/foundation/...`) Granite component resource types.
+* Use Coral 3 (`granite/ui/components/coral/foundation/...`) Granite component resources types. Do not use Coral 2 (`granite/ui/components/foundation/...`) Granite component resource types.
 * A Fixed Columns (`granite/ui/components/coral/foundation/fixedcolumns`) Granite component should be used to wrap all form fields. This ensures the width of the components is contained in full screen mode and they don't stretch to full width.
 
 ## Content XML
 
 #### Nodes
-* Node Names should use lowerCamelCase naming convention. Example: `sortOrder`.
+* Node Names should use the lowerCamelCase naming convention. Example: `sortOrder`.
 
 #### Properties
 * Property Names should use the lowerCamelCase naming convention. Example: `fieldDescription`.
