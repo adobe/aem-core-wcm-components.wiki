@@ -1,14 +1,14 @@
 Where relevant, component markup should be annotated with [Schema.org vocabulary](https://schema.org/docs/schemas.html) to improve the way the component is represented in Search Engine Results Pages (SERPs). Schema.org is recognized by all major search engines.
 
 ### Contents
-* [Schema.org Example](#schema.org-example)
-* [When to use Schema.org Microdata](#when-to-use-schema.org-microdata)
-* [Verifying Schema.org Microdata](#verifying-schema.org-microdata)
+* [Schema.org Example](#schemaorg-example)
+* [When to use Schema.org Microdata](#when-to-use-schemaorg-microdata)
+* [Verifying Schema.org Microdata](#verifying-schemaorg-microdata)
 
 ## Schema.org Example
 
 The [Image Component](https://github.com/adobe/aem-core-wcm-components/blob/master/content/src/content/jcr_root/apps/core/wcm/components/image/v2/image/image.html) uses Schema.org vocabulary. It produces markup similar to:
-```
+```html
 <div itemscope="" itemtype="http://schema.org/ImageObject">
   <img src="rio.jpg" itemprop="contentUrl" alt="Sunset at Rio De Janeiro airport" title="Finally landed in Brazil">
   <meta itemprop="caption" content="First day in Brazil">
