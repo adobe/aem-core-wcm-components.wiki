@@ -16,6 +16,8 @@ HTML comments are rendered in the final markup, so unless there is a specific ne
 <!--/* Do use HTL comments */-->
 ```
 
+[↑ Back to top](#contents)
+
 ## Block Statements
 
 Style guide for [HTL Block Statements](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
@@ -73,6 +75,8 @@ Defining HTL block statements first means that variables are available for use i
 <h1 data-sly-test="${component.title}" class="cmp-component__title">${component.title}</h1>
 ```
 
+[↑ Back to top](#contents)
+
 ## Expression Language
 
 Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/expression-language.html).
@@ -106,3 +110,5 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 <!--/* Use */-->
 <a href="${component.link @ extension='html'}"></a>
 ```
+
+[↑ Back to top](#contents)
