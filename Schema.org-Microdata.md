@@ -1,6 +1,11 @@
 Where relevant, component markup should be annotated with [Schema.org vocabulary](https://schema.org/docs/schemas.html) to improve the way the component is represented in Search Engine Results Pages (SERPs). Schema.org is recognized by all major search engines.
 
-#### Example
+### Contents
+* [Schema.org Example](#schema.org-example)
+* [When to use Schema.org Microdata](#when-to-use-schema.org-microdata)
+* [Verifying Schema.org Microdata](#verifying-schema.org-microdata)
+
+## Schema.org Example
 
 The [Image Component](https://github.com/adobe/aem-core-wcm-components/blob/master/content/src/content/jcr_root/apps/core/wcm/components/image/v2/image/image.html) uses Schema.org vocabulary. It produces markup similar to:
 ```
@@ -15,12 +20,12 @@ Resulting in the following Schema:
 * **contentUrl** `https://mysite.com/rio.jpg`
 * **caption** `First day in Brazil`
 
-#### When to use Schema.org Microdata
+## When to use Schema.org Microdata
 Common Schema use-cases include creative works, events, people and places. For many components, there won't be a schema suitable for the markup that is produced. 
 
 For new components, check the [Schema.org schemas](https://schema.org/docs/schemas.html) list.
 
 For components already using a schema (e.g. [ImageObject](https://schema.org/ImageObject) in the Image Component example), check for any additional properties that may be applied.
 
-#### Verifying Microdata
+## Verifying Schema.org Microdata
 The Google [Structured Data Testing Tool](http://www.google.com/webmasters/tools/richsnippets) is a great tool for verifying the microdata from a markup snippet or page URL. 
