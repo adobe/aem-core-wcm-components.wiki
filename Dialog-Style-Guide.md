@@ -1,3 +1,5 @@
+Style guide for Core Component edit and policy dialogs.
+
 ## General 
 * Use Coral 3 (`granite/ui/components/coral/foundation/...`) Granite component resources types. Do not use Coral 2 (`granite/ui/components/foundation/...`) Granite component resource types.
 * A Fixed Columns (`granite/ui/components/coral/foundation/fixedcolumns`) Granite component should be used to wrap all form fields. This ensures the width of the components is contained in full screen mode and they don't stretch to full width.
