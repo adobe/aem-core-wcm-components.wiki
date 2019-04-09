@@ -20,6 +20,8 @@ Resulting in the following Schema:
 * **contentUrl** `https://mysite.com/rio.jpg`
 * **caption** `First day in Brazil`
 
+[↑ Back to top](#contents)
+
 ## When to use Schema.org Microdata
 Common Schema use-cases include creative works, events, people and places. For many components, there won't be a schema suitable for the markup that is produced. 
 
@@ -27,5 +29,9 @@ For new components, check the [Schema.org schemas](https://schema.org/docs/schem
 
 For components already using a schema (e.g. [ImageObject](https://schema.org/ImageObject) in the Image Component example), check for any additional properties that may be applied.
 
+[↑ Back to top](#contents)
+
 ## Verifying Schema.org Microdata
 The Google [Structured Data Testing Tool](http://www.google.com/webmasters/tools/richsnippets) is a great tool for verifying the microdata from a markup snippet or page URL. 
+
+[↑ Back to top](#contents)
