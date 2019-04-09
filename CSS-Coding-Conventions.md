@@ -44,5 +44,3 @@ The BEM notation used in the Core Components follows the standard [BEM naming sc
 
 #### State Modifiers
 Some BEM implementations prefix state modifiers (active, disabled etc.) with an "is" keyword `block__element--is-state`. In Core Components the preferred pattern is to use a standard modifier with no prefix `block__element--state`.
-
-[↑ Back to top](#contents)
