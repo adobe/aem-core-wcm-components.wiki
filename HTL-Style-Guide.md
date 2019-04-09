@@ -74,7 +74,7 @@ Defining HTL block statements first means that variables are available for use i
 
 ## Expression Language
 
-Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
+Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/expression-language.html).
 
 #### Simplify String Expressions Involving the Ternary Operator
 
