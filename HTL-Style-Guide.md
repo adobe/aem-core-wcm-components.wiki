@@ -82,7 +82,7 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 <div data-sly-test=“{image.titleAsPopup}” title="${image.title}”>
 
 <!--/* Use */-->
-<div title="${image.titleAsPopup && image.title}”>
+<div title="${image.titleAsPopup && image.title}">
 ```
 
 #### Prefer the extension option for links over a hardcoded extension
