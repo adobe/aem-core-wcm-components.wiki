@@ -37,6 +37,8 @@ Style guide for the edit and policy dialogs used in the Adobe Experience Manager
 * The Field Description should not simply repeat the Field Label text.
 * The Field Description should use Sentence Case [0].
 
+[↑ Back to top](#contents)
+
 ***
 
 [0] - [Case Converter](https://convertcase.net/)
