@@ -7,7 +7,7 @@ Style guide for [HTL](https://docs.adobe.com/content/help/en/experience-manager-
 
 ## Comments
 
-#### Prefer HTL comments over HTML comments
+#### Prefer HTL Comments Over HTML Comments
 HTML comments are rendered in the final markup, so unless there is a specific need, HTL comments are always preferred.
 ```
 <!-- Don't use HTML comments -->
@@ -19,7 +19,7 @@ HTML comments are rendered in the final markup, so unless there is a specific ne
 
 Style guide for [HTL Block Statements](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
 
-#### Don't use sly elements unless necessary
+#### Don't Use sly Elements Unless Necessary
 
 ```html
 <!--/* Instead of */-->
@@ -31,10 +31,10 @@ Style guide for [HTL Block Statements](https://docs.adobe.com/content/help/en/ex
 <h1 data-sly-test.title="${component.title}">${title}</h1>
 ```
 
-#### Don't use a self-closing sly element. 
+#### Don't Use a Self-closing sly Element
 Rather than `<sly/>`, use `<sly></sly>`, as the `sly` element is neither a void nor foreign element. See [html5 start tags](https://www.w3.org/TR/html5/syntax.html#start-tags).
 
-#### Prefer data-sly-repeat over data-sly-list
+#### Prefer data-sly-repeat Over data-sly-list
 Use `data-sly-repeat` over `data-sly-list`, in order to avoid creating unnecessary `sly` tags. 
 
 ```html
@@ -47,7 +47,7 @@ Use `data-sly-repeat` over `data-sly-list`, in order to avoid creating unnecessa
 <div data-sly-repeat.child="${container.children}" data-sly-resource="${child}"></div>
 ```
 
-#### Re-use data-sly-test variables
+#### Re-use data-sly-test Variables
 If a `data-sly-test` is used multiple times, define a variable and re-use it, for performance reasons.
 ```html
 <!--/* Instead of */-->
@@ -76,7 +76,7 @@ Defining HTL block statements first means that variables are available for use i
 
 Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
 
-#### Simplify String expressions involving the ternary operator
+#### Simplify String Expressions Involving the Ternary Operator
 
 ```html
 <!--/* Instead of */-->
@@ -86,7 +86,7 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 <div class="${cssClass || 'my-class'}"></div>
 ```
 
-#### Simplify String expressions based on a test
+#### Simplify String Expressions Based on a Test
 
 ```html
 <!--/* Instead of */-->
@@ -96,7 +96,7 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 <div title="${image.titleAsPopup && image.title}">
 ```
 
-#### Prefer the extension option for links over a hardcoded extension
+#### Prefer the Extension Option for Links Over a Hardcoded Extension
 
 ```html
 <!--/* Instead of */-->
