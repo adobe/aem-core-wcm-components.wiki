@@ -17,6 +17,8 @@ Style guide for the edit and policy dialogs used in the Adobe Experience Manager
 #### Properties
 * Property Names should use the lowerCamelCase naming convention. Example: `fieldDescription`.
 
+[↑ Back to top](#contents)
+
 ## Form Fields
 
 #### Field Name Property
