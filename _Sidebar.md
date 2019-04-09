@@ -10,7 +10,7 @@
 * [Sling Model Delegation Pattern](Delegation-Pattern-for-Sling-Models)
 * [Adaptive Image Servlet](the-adaptive-image-servlet)
 
-#### Conventions
+#### Style Guides
 
 * [CSS](css-coding-conventions)
 * [Dialogs](dialogs)
