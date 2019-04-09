@@ -95,7 +95,7 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 
 ```html
 <!--/* Instead of */-->
-<div data-sly-test=“{image.titleAsPopup}” title="${image.title}”>
+<div data-sly-test=“{image.titleAsPopup}" title="${image.title}”>
 
 <!--/* Use */-->
 <div title="${image.titleAsPopup && image.title}">
