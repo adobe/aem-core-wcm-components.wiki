@@ -14,4 +14,5 @@
 
 * [CSS](css-coding-conventions)
 * [Dialogs](dialog-style-guide)
+* [HTL](htl-style-guide)
 * [Schema.org Microdata](schema.org-microdata)
