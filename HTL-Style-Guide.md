@@ -9,7 +9,8 @@ Style guide for [HTL](https://docs.adobe.com/content/help/en/experience-manager-
 
 #### Prefer HTL Comments Over HTML Comments
 HTML comments are rendered in the final markup, so unless there is a specific need, HTL comments are always preferred.
-```
+
+```html
 <!-- Don't use HTML comments -->
 
 <!--/* Do use HTL comments */-->
