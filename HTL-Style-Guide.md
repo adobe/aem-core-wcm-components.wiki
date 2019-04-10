@@ -101,6 +101,18 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 <div title="${image.titleAsPopup && image.title}">
 ```
 
+#### Only Set a Display Context If Necessary
+
+In most cases the display context can be left out as it is determined automatically.
+
+```
+<!--/* Instead of */-->
+<a href="${component.link @ context = 'uri'}"></a>
+
+<!--/* Use */-->
+<a href="${component.link}"></a>
+```
+
 #### Prefer the Extension Option for Links Over a Hardcoded Extension
 
 ```html
@@ -109,6 +121,26 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 
 <!--/* Use */-->
 <a href="${component.link @ extension='html'}"></a>
+```
+
+#### Drop Method Prefixes When Accessing Properties from Java Getter Functions
+
+Java getter functions such as `getTitle()` or `isActive()` can be accessed without the `get` or `is` prefixes and lowering the case of the following character. All properties should be accessed this way for consistency and readability.
+
+```html
+<!--/* Instead of */-->
+<p>${component.getTitle}</p>
+
+<!--/* Use */-->
+<p>${component.title}</p>
+```
+
+```html
+<!--/* Instead of */-->
+<a href="${item.link}" data-sly-unwrap="${item.isActive}">...</a>
+
+<!--/* Use */-->
+<a href="${item.link}" data-sly-unwrap="${item.active}">...</a>
 ```
 
 [↑ Back to top](#contents)
