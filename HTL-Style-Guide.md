@@ -105,7 +105,7 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 
 In most cases the display context can be left out as it is determined automatically.
 
-```
+```html
 <!--/* Instead of */-->
 <a href="${component.link @ context = 'uri'}"></a>
 
@@ -141,6 +141,20 @@ Java getter functions such as `getTitle()` or `isActive()` can be accessed witho
 
 <!--/* Use */-->
 <a href="${item.link}" data-sly-unwrap="${item.active}">...</a>
+```
+
+#### Don't Write Unnecessary Expressions for Literals
+
+```html
+<!--/* Instead of */-->
+<sly data-sly-use.clientlib="${'/libs/granite/sightly/templates/clientlib.html'}">
+    ...
+</sly>
+
+<!--/* Use */-->
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
+    ...
+</sly>
 ```
 
 [↑ Back to top](#contents)
