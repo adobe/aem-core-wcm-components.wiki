@@ -77,7 +77,7 @@ Defining HTL block statements first means that variables are available for use i
 
 #### Place Use Data-sly-use Statements On Top-level Elements
 
-Since `data-sly-use` identifiers are [always global](https://docs.adobe.com/docs/en/htl/docs/use-api/java.html#Local%20identifier), the `data-sly-use` attribute should be placed on top-level elements - making it easier to see name clashes and preventing multiple initialization of same object.
+Since `data-sly-use` identifiers are [always global](https://docs.adobe.com/docs/en/htl/docs/use-api/java.html#Local%20identifier), the `data-sly-use` attribute should be placed on top-level elements - making it easier to see name clashes and preventing multiple initialization of same Object.
 
 ```html
 <!--/* Instead of */-->
