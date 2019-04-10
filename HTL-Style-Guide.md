@@ -118,7 +118,7 @@ To improve readability, use meaningful identifier names. Fullwords rather than s
 </sly>
 ```
 
-4.4 Use lowerCamelCase for Identifier Names
+#### Use lowerCamelCase for Identifier Names
 
 ```html
 <!--/* Instead of */-->
