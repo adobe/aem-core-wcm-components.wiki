@@ -91,6 +91,47 @@ Since `data-sly-use` identifiers are [always global](https://docs.adobe.com/docs
 </section>
 ```
 
+#### Use Meaningful Identifier Names
+
+To improve readability, use meaningful identifier names. Fullwords rather than shorthands or acronyms are preferred.
+
+```html
+<!--/* Instead of */-->
+<sly data-sly-use.comp="com.example.models.Teaser">
+    ...
+</sly>
+ 
+<!--/* Use */-->
+<sly data-sly-use.teaser="com.example.TeaserComponent">
+    ...
+</sly>
+
+```html
+<!--/* Instead of */-->
+<sly data-sly-use.bc="com.example.models.breadcrumb">
+    ...
+</sly>
+ 
+<!--/* Use */-->
+<sly data-sly-use.breadcrumb="com.example.models.Breadcrumb">
+    ...
+</sly>
+```
+
+4.4 Use lowerCamelCase for Identifier Names
+
+```html
+<!--/* Instead of */-->
+<sly data-sly-use.languagenavigation="com.example.models.LanguageNavigation">
+    ...
+</sly>
+ 
+<!--/* Use */-->
+<sly data-sly-use.languageNavigation="com.example.models.LanguageNavigation">
+    ...
+</sly>
+```
+
 [↑ Back to top](#contents)
 
 ## Expression Language
