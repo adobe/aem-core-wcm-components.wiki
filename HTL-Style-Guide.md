@@ -105,6 +105,7 @@ To improve readability, use meaningful identifier names. Fullwords rather than s
 <sly data-sly-use.teaser="com.example.TeaserComponent">
     ...
 </sly>
+```
 
 ```html
 <!--/* Instead of */-->
