@@ -75,6 +75,22 @@ Defining HTL block statements first means that variables are available for use i
 <h1 data-sly-test="${component.title}" class="cmp-component__title">${component.title}</h1>
 ```
 
+#### Place Use Data-sly-use Statements On Top-level Elements
+
+Since `data-sly-use` identifiers are [always global](https://docs.adobe.com/docs/en/htl/docs/use-api/java.html#Local%20identifier), the `data-sly-use` attribute should be placed on top-level elements - making it easier to see name clashes and preventing multiple initialization of same object.
+
+```html
+<!--/* Instead of */-->
+<div class="cmp-teaser">
+   <h3 data-sly-use.teaser="com.example.models.Teaser">${teaser.title}</h3>
+</div>
+
+<!--/* Use */-->
+<div data-sly-use.teaser="com.example.models.Teaser" class="cmp-teaser">
+   <h3>${teaser.title}</h3>
+</section>
+```
+
 [↑ Back to top](#contents)
 
 ## Expression Language
