@@ -161,7 +161,8 @@ In most cases the display context can be left out as it is determined automatica
 <a href="${component.link}"></a>
 ```
 
-#### Prefer the Extension Option for Links Over a Hardcoded Extension
+#### Prefer the Extension Option for URLs Over a Hardcoded Extension
+See [HTL URL Manipulation](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html#url-manipulation).
 
 ```html
 <!--/* Instead of */-->
