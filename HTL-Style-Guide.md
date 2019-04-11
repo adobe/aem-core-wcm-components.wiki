@@ -178,7 +178,7 @@ In most cases the display context can be left out as it is determined automatica
 <a href="${component.link}.html"></a>
 
 <!--/* Use */-->
-<a href="${component.link @ extension='html'}"></a>
+<a href="${component.link @ extension = 'html'}"></a>
 ```
 
 #### Drop Method Prefixes When Accessing Properties from Java Getter Functions
