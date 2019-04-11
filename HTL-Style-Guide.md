@@ -149,16 +149,6 @@ Style Guide for [HTL Expression Language](https://docs.adobe.com/content/help/en
 <div class="${cssClass || 'my-class'}"></div>
 ```
 
-#### Simplify String Expressions Based on a Test
-
-```html
-<!--/* Instead of */-->
-<div data-sly-test=“{image.titleAsPopup}" title="${image.title}”>
-
-<!--/* Use */-->
-<div title="${image.titleAsPopup && image.title}">
-```
-
 #### Only Set a Display Context If Necessary
 
 In most cases the display context can be left out as it is determined automatically.
