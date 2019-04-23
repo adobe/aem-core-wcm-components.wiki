@@ -34,6 +34,7 @@ Style guide for the edit and policy dialogs used in the Adobe Experience Manager
 * The Field Name should be easily understood and simply describe the associated functionality.
 * The Field Label should typically match the Field Name Attribute. Example: `./maxItems` -> `Max Items`
 * All Field Labels should use Title Case [0].
+* Field Labels should be descriptive rather than instructive. Instead of `Select Max Items`, prefer `Max Items`.
 
 #### Field Description
 * All Form Fields should have a `fieldDescription` property.
