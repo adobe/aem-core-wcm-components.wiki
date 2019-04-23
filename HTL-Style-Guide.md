@@ -22,6 +22,36 @@ HTML comments are rendered in the final markup, so unless there is a specific ne
 
 Style guide for [HTL Block Statements](https://docs.adobe.com/content/help/en/experience-manager-htl/using/htl/block-statements.html).
 
+#### Use the sly Tag for All Elements That Are Not Part of the Markup
+
+```html
+<!--/* Instead of */-->
+<div data-sly-include="content.html" data-sly-unwrap></div>
+ 
+<!--/* Use */-->
+<sly data-sly-include="content.html"></sly>
+```
+
+```html
+<!--/* Instead of */-->
+<div data-sly-resource="${item @ selectors='event'}" data-sly-unwrap></div>
+ 
+<!--/* Use */-->
+<sly data-sly-resource="${item @ selectors = 'event'}"></sly>
+```
+
+```html
+<!--/* Instead of */-->
+<div data-sly-test="${event.hasDate}" data-sly-unwrap>
+    ...
+</div>
+ 
+<!--/* Use */-->
+<sly data-sly-test="${event.hasDate}">
+    ...
+</sly>
+```
+
 #### Don't Use sly Elements Unless Necessary
 
 ```html
