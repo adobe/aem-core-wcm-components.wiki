@@ -24,7 +24,6 @@ Adobe is providing work-in-progress components as a technical preview. Please se
 
 Keep in mind that based on feedback, the priorities can shift and different items to the ones planned here may be worked on.
 
-* **[Content Fragment List](../issues/340)** - new component, in development
 * **[Download](../issues/217)** - new component, in development
 * **[Video](../issues/218)** - new component, in RTC
 * **[Social Media](../issues/219)** - new component, in RTC
