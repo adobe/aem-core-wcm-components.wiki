@@ -163,6 +163,22 @@ To improve readability, use meaningful identifier names. Fullwords rather than s
 </sly>
 ```
 
+#### Avoid the Element, Attribute and Text Block Statements
+
+Usually these block statements can be avoided, leading to cleaner, more easily read code.
+
+```html
+<!--/* Instead of */-->
+<div data-sly-element="${teaser.titleElement}">${teaser.title}</div>
+<a data-sly-attribute.href="${teaser.link}" href="#"></a>
+<p data-sly-text="${teaser.description}"></p>
+ 
+<!--/* Use */-->
+<h2>${teaser.title}</h2>
+<a href="${teaser.link}"></a>
+<p>${teaser.description}</p>
+```
+
 [↑ Back to top](#contents)
 
 ## Expression Language
