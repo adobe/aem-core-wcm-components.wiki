@@ -12,9 +12,9 @@
 ## Get Involved
 
 * Checkout the Roadmap below, and for the top items, tell us about your needs and requirements.
-* Subscribe to the [Component Round Table](https://gabrielwalt.typeform.com/to/aKeZS6) to participate in sessions about the components.
 * If anything is preventing you from being able to use a component, or if it has missing features or bugs, then please open an issue describing what you'd expect.
 * To contribute, we welcome very much pull requests. If your contribution represents a larger effort, then please create an issue upfront to make sure that we agree on the intent, in order to avoid rejections of contributions because of disagreeing views.
+* If you have thoughts on the code, the general architecture of the project, or would like some initial feedback on a feature you are thinking of coding, you can visit the [Core Components Developer Mailing List](https://groups.google.com/forum/#!forum/aem-core-components-dev) on Google Groups, or [subscribe via email](aem-core-components-dev+subscribe@googlegroups.com).
 
 ## Roadmap
 
