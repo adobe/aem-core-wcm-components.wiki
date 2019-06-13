@@ -132,7 +132,7 @@ To improve readability, use meaningful identifier names. Fullwords rather than s
 </sly>
  
 <!--/* Use */-->
-<sly data-sly-use.teaser="com.example.TeaserComponent">
+<sly data-sly-use.teaser="com.example.models.Teaser">
     ...
 </sly>
 ```
