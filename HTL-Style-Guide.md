@@ -118,7 +118,7 @@ Since `data-sly-use` identifiers are [always global](https://docs.adobe.com/docs
 <!--/* Use */-->
 <div data-sly-use.teaser="com.example.models.Teaser" class="cmp-teaser">
    <h3>${teaser.title}</h3>
-</section>
+</div>
 ```
 
 #### Use Meaningful Identifier Names
