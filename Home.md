@@ -12,10 +12,6 @@ Below is a somewhat ordered backlog of the main new components and features (ign
 * **AMP (Accelerated Mobile Pages) capability**
 * **[Form Validation capability](../issues/56)**
 * **Form Captcha**
-* **Container capabilities**
-  * support HTML grid layout
-  * support CSS flexbox layout
-  * support column control layout
 * **Author Byline**
 * **[Form Show/Hide capability](../issues/19)**
 * **Form Upload**
