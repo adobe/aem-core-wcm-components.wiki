@@ -10,12 +10,13 @@ Below is a somewhat ordered backlog of the new components or features (ignoring 
 * **[Image List](https://github.com/adobe/aem-core-wcm-components/pull/608)**
 * **[Table of Contents](https://github.com/adobe/aem-core-wcm-components/tree/feature/table-of-content)**
 * **AMP (Accelerated Mobile Pages)**
+* **[Form Validation capability](../issues/56)**
+* **Form Captcha**
 * **Container capabilities**
   * support HTML grid layout
   * support CSS flexbox layout
   * support column control layout
-* **[Form Validation capability](../issues/56)**
-* **Form Captcha**
+* **Author Byline**
 * **[Form Show/Hide capability](../issues/19)**
 * **Form Upload**
 * **Form Multi-Field**
