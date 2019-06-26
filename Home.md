@@ -9,7 +9,7 @@ Below is a somewhat ordered backlog of the new components or features (ignoring 
 * **[Embed](https://github.com/adobe/aem-core-wcm-components/tree/feature/embed-component)**
 * **[Image List](https://github.com/adobe/aem-core-wcm-components/pull/608)**
 * **[Table of Contents](https://github.com/adobe/aem-core-wcm-components/tree/feature/table-of-content)**
-* **AMP (Accelerated Mobile Pages)**
+* **AMP (Accelerated Mobile Pages) capability**
 * **[Form Validation capability](../issues/56)**
 * **Form Captcha**
 * **Container capabilities**
