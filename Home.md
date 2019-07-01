@@ -3,7 +3,7 @@
 Below is a somewhat ordered backlog of the main new components and features (ignoring the numerous smaller enhancements). Keep in mind that this list only intends to give a very rough idea about what we plan to work on, and the priorities can shift.
 
 * [Data Layer capability](https://github.com/adobe/aem-core-wcm-components/pull/619)
-* [Link Tracker](https://github.com/adobe/aem-core-wcm-components/issues/592)
+* [Link Tracker capability](https://github.com/adobe/aem-core-wcm-components/issues/592)
 * [Search Result component](https://github.com/adobe/aem-core-wcm-components/pull/653)
 * [Experience Fragment component](https://github.com/adobe/aem-core-wcm-components/pull/541)
 * [Modal component](https://github.com/adobe/aem-core-wcm-components/tree/feature/modal)
