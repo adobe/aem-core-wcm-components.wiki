@@ -11,7 +11,7 @@ Below is a somewhat ordered backlog of the main new components and features (ign
 * Image List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
 * Table of Contents component - [Branch](../tree/feature/table-of-content)
 * AMP (Accelerated Mobile Pages) capability - [Branch](../tree/issue/CQ-4269922)
-* Form Validation capability - [RTC1](../issues/56), [RTC2](../issues/535), [RTC3](../issues/536), [Branch2](../tree/feature/configurable-id-form-components), [Branch3](../tree/feature/form-text-validation)
+* Form Validation capability - [RTC1](../issues/56), [RTC2](../issues/535), [RTC3](../issues/536), [PR3](../pull/560), [Branch2](../tree/feature/configurable-id-form-components), [Branch3](../tree/feature/form-text-validation)
 * Form Captcha component
 * Author Byline component
 * Form Show/Hide capability - [RTC](../issues/19)
