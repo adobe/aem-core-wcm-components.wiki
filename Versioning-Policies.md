@@ -18,13 +18,12 @@ The following sections summarise all the possible changes and their impact on th
 
 ## HTML Markup
 **Backwards compatible changes:**
-* adding new markup/nodes that would not require a change of CSS selectors, or does not modify the markup's semantics
-* adding new attributes
+* adding new HTML attributes
 
 **Incompatible changes:**
-* adding new markup that requires new CSS selectors in order for the previous functionality to work correctly
-* removing existing markup/nodes
-* removing existing attributes
+* adding new HTML elements
+* removing existing HTML elements
+* removing existing HTML attributes
 
 
 ## CSS Selectors
