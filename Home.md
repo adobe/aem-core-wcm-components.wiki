@@ -2,10 +2,10 @@
 
 Below is a somewhat ordered backlog of the main new components and features (ignoring the numerous smaller enhancements). Keep in mind that this list only intends to give a very rough idea about what we plan to work on, and the priorities can shift.
 
-* Data Layer capability - [RTC](../issues/228), [PR](../pull/619), [Branch](../tree/feature/data-layer)
-* Link Tracker capability - [RTC](../issues/592)
 * Experience Fragment component - [RTC](../issues/558), [PR](../pull/541), [Branch](../tree/feature/experience-fragment)
 * Embed component - [RTC1](../issues/219), [RTC2](../issues/571), [Branch1](../tree/issue/219-poc), [Branch2](../tree/feature/embed-component), [Branch3](../tree/feature/html)
+* Data Layer capability - [RTC](../issues/228), [PR](../pull/619), [Branch](../tree/feature/data-layer)
+* Link Tracker capability - [RTC](../issues/592)
 * Search Result component - [RTC](../issues/517), [PR](../pull/653), [Branch](../tree/feature/searchresult)
 * Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
 * Form Validation capability - [RTC1](../issues/56), [RTC2](../issues/535), [RTC3](../issues/536), [PR3](../pull/560), [Branch2](../tree/feature/configurable-id-form-components), [Branch3](../tree/feature/form-text-validation)
