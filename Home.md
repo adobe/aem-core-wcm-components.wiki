@@ -2,9 +2,9 @@
 
 Below is a somewhat ordered backlog of the main new components and features (ignoring the numerous smaller enhancements). Keep in mind that this list only intends to give a very rough idea about what we plan to work on, and the priorities can shift.
 
-* Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
 * Embed component - [RTC1](../issues/219), [RTC2](../issues/571), [Branch1](../tree/issue/219-poc), [Branch2](../tree/feature/embed-component), [Branch3](../tree/feature/html)
 * Data Layer capability - [RTC](../issues/228), [PR](../pull/619), [Branch](../tree/feature/data-layer)
+* Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
 * Link Tracker capability - [RTC](../issues/592)
 * Search Result component - [RTC](../issues/517), [PR](../pull/653), [Branch](../tree/feature/searchresult)
 * Image List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
