@@ -42,6 +42,7 @@ image resource; the value is a Boolean;
 ## Conditional Requests
 Conditional requests via the `Last-Modified` header are supported by the Adaptive Image Servlet, but the caching of the `Last-Modified` header [needs to be enabled in the Dispatcher](https://docs.adobe.com/content/help/en/experience-manager-dispatcher/using/configuring/dispatcher-configuration.html#caching-http-response-headers).
 [The AEM Project Archetype](https://docs.adobe.com/content/help/en/experience-manager-core-components/using/developing/archetype/overview.html)'s sample Dispatcher configuration already contains this configuration.
+
 ----
 <a name="core-image-component">1</a> - all Core Image Component's resource types (`core/wcm/components/image/v1/image`,
 `core/wcm/components/image/v2/image`) inherit from this resource type
