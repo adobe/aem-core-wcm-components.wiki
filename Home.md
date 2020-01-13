@@ -3,13 +3,13 @@
 Below is a somewhat ordered backlog of the main new components and features (ignoring the numerous smaller enhancements). Keep in mind that this list only intends to give a very rough idea about what we plan to work on, and the priorities can shift.
 
 * Data Layer capability - [RTC](../issues/228), [PR](../pull/619), [Branch](../tree/feature/data-layer)
+* AMP (Accelerated Mobile Pages) capability - [PR](../pull/861)
 * Link Tracker capability - [RTC](../issues/592)
 * Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
 * Search Result component - [RTC](../issues/517), [PR](../pull/653), [Branch](../tree/feature/searchresult)
 * Image List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
 * Form Validation capability - [RTC1](../issues/56), [RTC2](../issues/535), [RTC3](../issues/536), [PR3](../pull/560), [Branch2](../tree/feature/configurable-id-form-components), [Branch3](../tree/feature/form-text-validation)
 * Form Captcha component
-* AMP (Accelerated Mobile Pages) capability - [PR](../pull/861)
 * Table of Contents component - [Branch](../tree/feature/table-of-content)
 * Author Byline component
 * Form Show/Hide capability - [RTC](../issues/19)
