@@ -15,4 +15,4 @@ Below is a somewhat ordered backlog of the main new components and features (ign
 * Form Show/Hide capability - [RTC](../issues/19)
 * Form Upload component
 * Form Multi-Field component
-* Email support for Core Components
+* Email support for Core Components – [RTC](../issues/916)
