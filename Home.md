@@ -5,7 +5,7 @@ Below is a somewhat ordered backlog of the main new components and features (ign
 * Data Layer capability - [RTC](../issues/228), [PR](../pull/619), [Branch](../tree/feature/data-layer)
 * AMP (Accelerated Mobile Pages) capability - [PR](../pull/861)
 * Link Tracker capability - [RTC](../issues/592)
-* PDF Viewer Component
+* PDF Viewer Component – [RTC](../issues/944)
 * Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
 * Search Result component - [RTC](../issues/517), [PR](../pull/653), [Branch](../tree/feature/searchresult)
 * Teaser List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
