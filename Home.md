@@ -6,11 +6,11 @@ Below is a somewhat ordered backlog of the main new components and features (ign
 * AMP (Accelerated Mobile Pages) capability - [PR](../pull/861)
 * Component ID capability – [RTC](../issues/535)[PR](../pull/912)
 * Link Tracker capability - [RTC](../issues/592)
-* PDF Viewer Component - [RTC](../issues/944)
+* PDF Viewer component - [RTC](../issues/944)
 * Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
 * Search Result component - [RTC](../issues/517), [PR](../pull/653), [Branch](../tree/feature/searchresult)
-* Teaser List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
 * Modernized Grid component
+* Teaser List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
 * Form Validation capability - [RTC1](../issues/56), [RTC2](../issues/535), [RTC3](../issues/536), [PR3](../pull/560), [Branch2](../tree/feature/configurable-id-form-components), [Branch3](../tree/feature/form-text-validation)
 * Form Captcha component
 * Table of Contents component - [Branch](../tree/feature/table-of-content)
