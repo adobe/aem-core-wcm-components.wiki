@@ -2,9 +2,7 @@
 
 Below is a somewhat ordered backlog of the main new components and features (ignoring the numerous smaller enhancements). Keep in mind that this list only intends to give a very rough idea about what we plan to work on, and the priorities can shift.
 
-* Data Layer capability - [API](https://github.com/adobe/adobe-client-data-layer), [RTC](../issues/228), [PR](../pull/949), [Branch](../tree/feature/data-layer)
 * AMP (Accelerated Mobile Pages) capability - [PR](../pull/861)
-* Component ID capability – [RTC](../issues/535), [PR](../pull/912)
 * PDF Viewer component - [RTC](../issues/944)
 * Link Tracker capability - [RTC](../issues/592)
 * Table of Contents component - [Branch](../tree/feature/table-of-content)
