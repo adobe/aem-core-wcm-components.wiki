@@ -3,7 +3,6 @@
 Below is a somewhat ordered backlog of the main new components and features (ignoring the numerous smaller enhancements). Keep in mind that this list only intends to give a very rough idea about what we plan to work on, and the priorities can shift.
 
 * AMP (Accelerated Mobile Pages) capability - [PR](../pull/861)
-* PDF Viewer component - [RTC](../issues/944)
 * Link Tracker capability - [RTC](../issues/592)
 * Table of Contents component - [Branch](../tree/feature/table-of-content)
 * Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
