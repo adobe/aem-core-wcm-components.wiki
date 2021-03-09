@@ -21,3 +21,9 @@ To ease the work of frontend developers that usually don't have AEM knowledge, i
 ## Removal of the CQ element
 
 ## Removal of the component placeholder elements
+
+# Predictable Configurations
+
+## Style System classes customizable by frontend developers
+
+## Responsive Grid classes customizable by frontend developers
