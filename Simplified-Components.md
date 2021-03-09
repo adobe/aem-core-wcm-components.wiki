@@ -4,11 +4,11 @@ To ease the work of frontend developers that usually don't have AEM knowledge, i
 
 ## Removal of allowed components
 
-## Link transformation performed by sling models
+## Link transformation performed by Sling Models
 
-## Style System exposed by sling models
+## Style System exposed by Sling Models
 
-## Responsive Grid exposed by sling models
+## Responsive Grid exposed by Sling Models
 
 # Predictable HTML output
 
