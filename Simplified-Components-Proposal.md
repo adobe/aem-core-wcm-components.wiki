@@ -14,7 +14,7 @@ The Page Model JSON output, also called "Content Services", is the API for exper
 
 ## Configurable Data Layer output
 
-## Extended Content Fragment Components
+## Extended Content Fragment component
 
 # Lean HTML output
 
