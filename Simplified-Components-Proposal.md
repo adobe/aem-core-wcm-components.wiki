@@ -33,3 +33,5 @@ The Page Model JSON output, also called "Content Services", is the API for exper
 ## Customizable Responsive Grid class names
 
 ## Configurable Data Layer support
+
+## Extended Content Fragment component
