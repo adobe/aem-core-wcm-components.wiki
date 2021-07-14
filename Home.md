@@ -1,17 +1,12 @@
 # Core WCM Components Roadmap
 
-The below roadmap is outdated and is being reworked.
-
-* Link Tracker capability - [RTC](../issues/592)
-* Table of Contents component - [Branch](../tree/feature/table-of-content)
-* Modal component - [RTC](../issues/509), [PR](../pull/570), [Branch](../tree/feature/modal)
-* Search Result component - [RTC](../issues/517), [PR](../pull/653), [Branch](../tree/feature/searchresult)
+* Capability to define a featured image at page level, with the image and the teaser components inheriting from this image by default.
+* Modernized and simplified image markup with `srcset` that doesn't rely on any JS anymore.
+* Improved SEO capability for the page component to make it more useable as-is out-of-the-box: sitemap capability + open graph meta tags.
+* More accessibility improvements after a detailed accessibility review of all the components.
+* Optimized page and image HTTP cache control headers for improved page performance.
+* Make components consistent on new version: HTML, JSON, data layer, dialogs, etc
+* Extended List component, rendering the items as teasers and offering pagination
+* New Table of content component
+* New Modal component
 * Modernized Grid component
-* Teaser List component - [RTC](../issues/578), [PR](../pull/608), [Branch](../tree/feature/social-list)
-* Form Validation capability - [RTC1](../issues/56), [RTC2](../issues/535), [RTC3](../issues/536), [PR3](../pull/560), [Branch2](../tree/feature/configurable-id-form-components), [Branch3](../tree/feature/form-text-validation)
-* Form Captcha component
-* Author By-Line functionality
-* Form Show/Hide capability - [RTC](../issues/19)
-* Form Upload component
-* Form Multi-Field component
-* Email support for Core Components – [RTC](../issues/916)
