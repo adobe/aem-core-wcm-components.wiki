@@ -107,9 +107,6 @@ Below are a few example configurations and how it should render the table of con
     * Main title
     * Main teaser
         * Main teaser subtitle
-    * Sidebar title
-    * Sidebar teaser
-        * Sidebar teaser subtitle
 ```
 
 **3. Include="cmp-title" and Ignore=_none_:**
