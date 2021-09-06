@@ -20,8 +20,7 @@ As an author, I want to insert a table of content to my page that lists all the 
 
 # Nesting algorithm
 
-Nesting should function as a child-parent relationship where each item must have a top-level parent node, and where multiple nesting cannot happen .
-Items that have no parent like in example 3 should simply be nested once 
+Nesting should function as a child-parent relationship where each item must have a top-level parent node, and where multiple nesting cannot happen without a real element to materialize it. So it should never be possible to start an item or sub-item that is nested more than 1 level.
 
 ```
 --------------------------------
@@ -57,7 +56,7 @@ h3. Three  |  * Three
 h4. Four   |      * Four
 
 --------------------------------
-5: Nest items to their parents
+5: Nest items only when they have parents
 
 h4. One    |  * One
 h3. Two    |  * Two
@@ -65,10 +64,18 @@ h2. Three  |  * Three
 h4. Four   |      * Four
 
 --------------------------------
-6: Nest items to their parents
+6: Don't double-nest child item either
+
+h1. One    |  * One
+h4. Two    |      * Two
+h3. Three  |      * Three
+h2. Four   |      * Four
+
+--------------------------------
+7: Combining all complexities
 
 h3. One    |  * One
-h5. Two    |      * Two
-h4. Three  |      * Three
+h6. Two    |      * Two
+h5. Three  |      * Three
 h2. Four   |  * Four
 ```
