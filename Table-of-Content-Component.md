@@ -21,8 +21,42 @@ As an author, I want to insert a table of content to my page that lists all the 
 # Examples
 
 ```
-h1. One
-h2. Two
-h1. Three
-h2. Four
+--------------------------------
+Simple examples
+--------------------------------
+h1. One    |  * One
+h2. Two    |      * Two
+h3. Three  |          * Three
+h4. Four   |              * Four
+--------------------------------
+h1. One    |  * One
+h2. Two    |      * Two
+h1. Three  |  * Three
+h2. Four   |      * Four
+--------------------------------
+Deal nicely with bad nesting
+--------------------------------
+Ignore unused levels in-between:
+h1. One    |  * One
+h3. Two    |      * Two
+h5. Three  |          * Three
+h6. Four   |              * Four
+--------------------------------
+Ignore unused levels at start:
+h3. One    |  * One
+h4. Two    |      * Two
+h3. Three  |  * Three
+h4. Four   |      * Four
+--------------------------------
+Further examples
+--------------------------------
+h1. One    |  * One
+h2. Two    |      * Two
+h1. Three  |  * Three
+h3. Four   |      * Four (don't insert an unused level in-between item "Three" and "Four")
+--------------------------------
+h3. One    |  * One   (don't indent this as it has no parent)
+h2. Two    |  * Two   (don't indent this as it has no parent)
+h2. Three  |  * Three (don't indent this as it has no parent)
+h4. Four   |      * Four (indent this, but only once, as it has one parent)
 ```
