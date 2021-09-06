@@ -132,7 +132,6 @@ Below are a few example configurations and how it should render the table of con
 ```
 * Page title
     * Main title
-    * Main teaser
 ```
 
 **6. Include="cmp-title, cmp-teaser" and Ignore="sidebar, cmp-teaser__subtitle":**
