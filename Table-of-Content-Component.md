@@ -40,7 +40,7 @@ As an author, I want to insert a table of content to my page that lists all the 
 
 ## Design Dialog
 
-* "Settings" tab
+* "**Settings**" tab
     * "**Restrict list type**" label, with info popup "Whether the author should be able to choose the list type or not."\
       Drop-down with options "no restriction", "unordered list" or "ordered list", defaulting to "no restriction". 
     * "**Restrict title start level**" label, with info popup "Whether the author should be able to choose the the minimum title level to report in the table of content."\
@@ -51,7 +51,7 @@ As an author, I want to insert a table of content to my page that lists all the 
       Multi-list of text inputs.
     * "**Ignore class names**" label, with info popup "If set, titles with those class names, or contained within elements of the indicated class names will be ignored."\
       Multi-list of text inputs.
-* "Styles" tab with options as for any other core component.
+* "**Styles**" tab with options as for any other core component.
 
 # Nesting algorithm
 
