@@ -59,65 +59,153 @@ As an author, I want to insert a table of content to my page, so that visitors c
       Multi-list of text inputs.
 * "**Styles**" tab with options as for any other core component.
 
-# Nesting
+# Include & Ignore Behavior
+
+When both options the include and ignore class names are specified, then the component should also be able to correctly consider nested include and ignore classes.
+
+Let's take an example, assuming the following markup:
+```html
+<h1>Page title</h1>
+<div class="main">
+    <div class="cmp-title">
+        <h2>Title 1</h2>
+    </div>
+    <div class="cmp-teaser">
+        <h2 class="cmp-teaser__title">Teaser 1</h2>
+        <h3 class="cmp-teaser__subtitle">Teaser 1 subtitle</h3>
+    </div>
+</div>
+<div class="sidebar">
+    <div class="cmp-title">
+        <h2>Title 2</h2>
+    </div>
+    <div class="cmp-teaser">
+        <h2 class="cmp-teaser__title">Teaser 2</h2>
+        <h3 class="cmp-teaser__subtitle">Teaser 2 subtitle</h3>
+    </div>
+</div>
+```
+
+Below are a few example configurations and how it should render the table of content for that markup.
+
+**1. Include=_none_ and Ignore=_none_:**
+
+* Page title
+    * Main title
+    * Main teaser
+        * Main teaser subtitle
+    * Sidebar title
+    * Sidebar teaser
+        * Sidebar teaser subtitle
+
+**2. Include=_none_ and Ignore="sidebar":**
+
+* Page title
+    * Main title
+    * Main teaser
+        * Main teaser subtitle
+    * Sidebar title
+    * Sidebar teaser
+        * Sidebar teaser subtitle
+
+**3. Include="cmp-title" and Ignore=_none_:**
+
+* Page title
+    * Main title
+    * Sidebar title
+
+**4. Include="cmp-title, cmp-teaser__title" and Ignore=_none_:**
+
+* Page title
+    * Main title
+    * Main teaser
+    * Sidebar title
+    * Sidebar teaser
+
+**5. Include="cmp-title" and Ignore="sidebar":**
+
+* Page title
+    * Main title
+    * Main teaser
+
+**6. Include="cmp-title, cmp-teaser" and Ignore="sidebar, cmp-teaser__subtitle":**
+
+* Page title
+    * Main title
+    * Main teaser
+
+
+**7. Include="cmp-title, main" and Ignore="cmp-teaser__subtitle":**
+
+* Page title
+    * Main title
+    * Main teaser
+    * Sidebar title
+
+# Nesting Behavior
 
 Displaying the titles in a nested list can be tricky when authors jump some title levels in their content as it is not desired to have a table of content with empty levels displayed. To correctly display nesting, it helps to think of nesting as a parent to child relationship: an item should only be nested when it also has a corresponding parent. So when an H1 is followed by an H3, then  the hierarchy built by the table of content should consider the H3 as a direct child of the H1 component (without any intermediate node displayed). Below are listed a few examples that try to push this logic to its limit, illustrating what the resulting table of content should be. Those can potentially serve as test cases to verify the nesting logic.
 
+**1. Simple example:**
+
 ```
---------------------------------
-1: Simple example
+h1. Bla  |  * Bla
+h2. Bli  |      * Bli
+h3. Blo  |          * Blo
+h4. Blu  |              * Blu
+```
 
-h1. Bla    |  * Bla
-h2. Bli    |      * Bli
-h3. Blo    |          * Blo
-h4. Blu    |              * Blu
+**2. Simple example:**
 
---------------------------------
-2: Simple example
+```
+h1. Bla  |  * Bla
+h2. Bli  |      * Bli
+h1. Blo  |  * Blo
+h2. Blu  |      * Blu
+```
 
-h1. Bla    |  * Bla
-h2. Bli    |      * Bli
-h1. Blo    |  * Blo
-h2. Blu    |      * Blu
+**3. Ignore unused levels in-between:**
 
---------------------------------
-3: Ignore unused levels in-between
+```
+h1. Bla  |  * Bla
+h3. Bli  |      * Bli
+h5. Blo  |          * Blo
+h6. Blu  |              * Blu
+```
 
-h1. Bla    |  * Bla
-h3. Bli    |      * Bli
-h5. Blo    |          * Blo
-h6. Blu    |              * Blu
+**4. Ignore unused levels at start:**
 
---------------------------------
-4: Ignore unused levels at start
+```
+h3. Bla  |  * Bla
+h4. Bli  |      * Bli
+h3. Blo  |  * Blo
+h4. Blu  |      * Blu
+```
 
-h3. Bla    |  * Bla
-h4. Bli    |      * Bli
-h3. Blo    |  * Blo
-h4. Blu    |      * Blu
+**5. Don't nest items without a parent:**
 
---------------------------------
-5: Don't nest items without a parent
+```
+h4. Bla  |  * Bla
+h3. Bli  |  * Bli
+h2. Blo  |  * Blo
+h4. Blu  |      * Blu
+```
 
-h4. Bla    |  * Bla
-h3. Bli    |  * Bli
-h2. Blo    |  * Blo
-h4. Blu    |      * Blu
+**6. Don't double-nest child items:**
 
---------------------------------
-6: Don't double-nest child items
+```
+h1. Bla  |  * Bla
+h3. Bli  |      * Bli
+h2. Blo  |      * Blo
+h3. Blu  |          * Blu
+```
 
-h1. Bla    |  * Bla
-h3. Bli    |      * Bli
-h2. Blo    |      * Blo
-h3. Blu    |          * Blu
+**7. Combining all complexities:**
 
---------------------------------
-7: Combining all complexities
-
-h3. Bla    |  * Bla
-h6. Bli    |      * Bli
-h5. Blo    |      * Blo
-h2. Blu    |  * Blu
-h3. Ble    |      * Ble
+```
+h3. Bla  |  * Bla
+h6. Bli  |      * Bli
+h5. Blo  |      * Blo
+h2. Blu  |  * Blu
+h3. Ble  |      * Ble
 ```
