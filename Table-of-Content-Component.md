@@ -2,7 +2,7 @@ Component that renders a table of content to help navigating the page content.
 
 # Tracking
 
-This feature is tracked with issue #1816.
+This feature is tracked with issue [#1816](https://github.com/adobe/aem-core-wcm-components/issues/1816).
 
 # User Story
 
