@@ -13,11 +13,16 @@ As an author, I want to insert a table of content to my page that lists all the 
 * Capability for the author to choose how to render the list (unordered list - the default, or ordered list).
 * Capability for the author to restrict the start level (default being 1) and the end level (default being 6) of the titles listed.
 
-# Extended Requirements
+## Extended Requirements
 
 * Capability for the Carousel, Tabs and Accordion to automatically show potentially hidden element when navigating to it.
 * Same to function also when loading a page with the hash in the url: automatically show the corresponding Carousel, Tabs and Accordion element.
 
 # Examples
 
-
+```
+h1. One
+h2. Two
+h1. Three
+h2. Four
+```
