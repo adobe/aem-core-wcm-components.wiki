@@ -86,7 +86,7 @@ Let's take an example, assuming the following markup:
 </div>
 ```
 
-Below are a few example configurations and how it should render the table of content for that markup.
+Below are different configurations and how each should render the table of content for that markup.
 
 **1. Include=_none_ and Ignore=_none_:**
 
