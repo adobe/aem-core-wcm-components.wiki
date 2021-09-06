@@ -97,7 +97,7 @@ h3. Blo    |  * Blo
 h4. Blu    |      * Blu
 
 --------------------------------
-5: Don't nest items that have no parent
+5: Don't nest items without a parent
 
 h4. Bla    |  * Bla
 h3. Bli    |  * Bli
