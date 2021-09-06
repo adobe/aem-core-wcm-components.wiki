@@ -93,7 +93,7 @@ h3. Blo    |  * Blo
 h4. Blu    |      * Blu
 
 --------------------------------
-5: Nest items only when they have parents
+5: Don't nest items that have no parent
 
 h4. Bla    |  * Bla
 h3. Bli    |  * Bli
@@ -101,12 +101,12 @@ h2. Blo    |  * Blo
 h4. Blu    |      * Blu
 
 --------------------------------
-6: Don't double-nest child item either
+6: Don't double-nest child items without a parent
 
 h1. Bla    |  * Bla
-h4. Bli    |      * Bli
-h3. Blo    |      * Blo
-h2. Blu    |      * Blu
+h3. Bli    |      * Bli
+h2. Blo    |      * Blo
+h3. Blu    |          * Blu
 
 --------------------------------
 7: Combining all complexities
@@ -115,4 +115,5 @@ h3. Bla    |  * Bla
 h6. Bli    |      * Bli
 h5. Blo    |      * Blo
 h2. Blu    |  * Blu
+h3. Ble    |      * Ble
 ```
