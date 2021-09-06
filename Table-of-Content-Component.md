@@ -57,7 +57,7 @@ As an author, I want to insert a table of content to my page, so that visitors c
 
 # Nesting
 
-Displaying the titles in a nested list can be tricky when authors jump some title levels in their content as it is not desired to have a table of content with empty levels displayed. To correctly display nesting, it helps to think of nesting as a parent to child relationship: an item should only be nested when it also has a corresponding parent. So when an H1 is followed by an H3, in the hierarchy built by the table of content, the H3 should be considered as a direct child of the H1 component, and no empty intermediate node should be represented. Below are listed a few cases that try to push this logic to its limit, illustrating what the resulting table of content should be.
+Displaying the titles in a nested list can be tricky when authors jump some title levels in their content as it is not desired to have a table of content with empty levels displayed. To correctly display nesting, it helps to think of nesting as a parent to child relationship: an item should only be nested when it also has a corresponding parent. So when an H1 is followed by an H3, then  the hierarchy built by the table of content should consider the H3 as a direct child of the H1 component (without any intermediate node displayed). Below are listed a few examples that try to push this logic to its limit, illustrating what the resulting table of content should be. Those can potentially serve as test cases to verify the nesting logic.
 
 ```
 --------------------------------
