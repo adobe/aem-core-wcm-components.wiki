@@ -90,6 +90,7 @@ Below are a few example configurations and how it should render the table of con
 
 **1. Include=_none_ and Ignore=_none_:**
 
+```
 * Page title
     * Main title
     * Main teaser
@@ -97,9 +98,11 @@ Below are a few example configurations and how it should render the table of con
     * Sidebar title
     * Sidebar teaser
         * Sidebar teaser subtitle
+```
 
 **2. Include=_none_ and Ignore="sidebar":**
 
+```
 * Page title
     * Main title
     * Main teaser
@@ -107,40 +110,50 @@ Below are a few example configurations and how it should render the table of con
     * Sidebar title
     * Sidebar teaser
         * Sidebar teaser subtitle
+```
 
 **3. Include="cmp-title" and Ignore=_none_:**
 
+```
 * Page title
     * Main title
     * Sidebar title
+```
 
 **4. Include="cmp-title, cmp-teaser__title" and Ignore=_none_:**
 
+```
 * Page title
     * Main title
     * Main teaser
     * Sidebar title
     * Sidebar teaser
+```
 
 **5. Include="cmp-title" and Ignore="sidebar":**
 
+```
 * Page title
     * Main title
     * Main teaser
+```
 
 **6. Include="cmp-title, cmp-teaser" and Ignore="sidebar, cmp-teaser__subtitle":**
 
+```
 * Page title
     * Main title
     * Main teaser
-
+```
 
 **7. Include="cmp-title, main" and Ignore="cmp-teaser__subtitle":**
 
+```
 * Page title
     * Main title
     * Main teaser
     * Sidebar title
+```
 
 # Nesting Behavior
 
