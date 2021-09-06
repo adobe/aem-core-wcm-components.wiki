@@ -17,7 +17,7 @@ As an author, I want to insert a table of content to my page, so that visitors c
 * Other components that must function with the TOC component:
     * Capability for the Carousel, Tabs and Accordion to automatically show potentially hidden element when navigating to it.
     * Same to function also when loading a page with the hash in the url: automatically show the corresponding Carousel, Tabs and Accordion element.
-* The component must not impact page speed in any substantial ways (non-functional requirements):
+* The component must not impact page speed in any substantial ways:
     * It must not rely on JavaScript that might slow down the page in any way.
     * It must avoid any cumulative layout shifts that could be introduced by client-side rendering.
     * It must not slow down the first byte sent to the browser.
