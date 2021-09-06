@@ -65,23 +65,23 @@ When both options the include and ignore class names are specified, then the com
 
 Let's take an example, assuming the following markup:
 ```html
-<h1>Page title</h1>
+<h1 class="cmp-title">Page title</h1>
 <div class="main">
     <div class="cmp-title">
-        <h2>Title 1</h2>
+        <h2>Main title</h2>
     </div>
     <div class="cmp-teaser">
-        <h2 class="cmp-teaser__title">Teaser 1</h2>
-        <h3 class="cmp-teaser__subtitle">Teaser 1 subtitle</h3>
+        <h2 class="cmp-teaser__title">Main teaser</h2>
+        <h3 class="cmp-teaser__subtitle">Main teaser subtitle</h3>
     </div>
 </div>
 <div class="sidebar">
     <div class="cmp-title">
-        <h2>Title 2</h2>
+        <h2>Sidebar title</h2>
     </div>
     <div class="cmp-teaser">
-        <h2 class="cmp-teaser__title">Teaser 2</h2>
-        <h3 class="cmp-teaser__subtitle">Teaser 2 subtitle</h3>
+        <h2 class="cmp-teaser__title">Sidebar teaser</h2>
+        <h3 class="cmp-teaser__subtitle">Sidebar teaser subtitle</h3>
     </div>
 </div>
 ```
