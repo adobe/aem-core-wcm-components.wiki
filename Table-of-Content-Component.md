@@ -55,64 +55,64 @@ As an author, I want to insert a table of content to my page, so that visitors c
       Multi-list of text inputs.
 * "**Styles**" tab with options as for any other core component.
 
-# Nesting algorithm
+# Nesting
 
-Nesting should function as a child-parent relationship where each item must have a top-level parent node, and where multiple nesting cannot happen without a real element to materialize it. So it should never be possible to start an item or sub-item that is nested more than 1 level.
+Displaying the titles in a nested list can be tricky when authors jump some title levels in their content as it is not desired to have a table of content with empty levels displayed. To correctly display nesting, it helps to think of nesting as a parent to child relationship: an item should only be nested when it also has a corresponding parent. So when an H1 is followed by an H3, in the hierarchy built by the table of content, the H3 should be considered as a direct child of the H1 component, and no empty intermediate node should be represented. Below are listed a few cases that try to push this logic to its limit, illustrating what the resulting table of content should be.
 
 ```
 --------------------------------
 1: Simple example
 
-h1. One    |  * One
-h2. Two    |      * Two
-h3. Three  |          * Three
-h4. Four   |              * Four
+h1. Bla    |  * Bla
+h2. Bli    |      * Bli
+h3. Blo    |          * Blo
+h4. Blu    |              * Blu
 
 --------------------------------
 2: Simple example
 
-h1. One    |  * One
-h2. Two    |      * Two
-h1. Three  |  * Three
-h2. Four   |      * Four
+h1. Bla    |  * Bla
+h2. Bli    |      * Bli
+h1. Blo    |  * Blo
+h2. Blu    |      * Blu
 
 --------------------------------
 3: Ignore unused levels in-between
 
-h1. One    |  * One
-h3. Two    |      * Two
-h5. Three  |          * Three
-h6. Four   |              * Four
+h1. Bla    |  * Bla
+h3. Bli    |      * Bli
+h5. Blo    |          * Blo
+h6. Blu    |              * Blu
 
 --------------------------------
 4: Ignore unused levels at start
 
-h3. One    |  * One
-h4. Two    |      * Two
-h3. Three  |  * Three
-h4. Four   |      * Four
+h3. Bla    |  * Bla
+h4. Bli    |      * Bli
+h3. Blo    |  * Blo
+h4. Blu    |      * Blu
 
 --------------------------------
 5: Nest items only when they have parents
 
-h4. One    |  * One
-h3. Two    |  * Two
-h2. Three  |  * Three
-h4. Four   |      * Four
+h4. Bla    |  * Bla
+h3. Bli    |  * Bli
+h2. Blo    |  * Blo
+h4. Blu    |      * Blu
 
 --------------------------------
 6: Don't double-nest child item either
 
-h1. One    |  * One
-h4. Two    |      * Two
-h3. Three  |      * Three
-h2. Four   |      * Four
+h1. Bla    |  * Bla
+h4. Bli    |      * Bli
+h3. Blo    |      * Blo
+h2. Blu    |      * Blu
 
 --------------------------------
 7: Combining all complexities
 
-h3. One    |  * One
-h6. Two    |      * Two
-h5. Three  |      * Three
-h2. Four   |  * Four
+h3. Bla    |  * Bla
+h6. Bli    |      * Bli
+h5. Blo    |      * Blo
+h2. Blu    |  * Blu
 ```
