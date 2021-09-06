@@ -1,5 +1,9 @@
 Component that renders a table of content to help navigating the page content.
 
+# Tracking
+
+This feature is tracked with https://github.com/adobe/aem-core-wcm-components/issues/1816
+
 # User Story
 
 As an author, I want to insert a table of content to my page, so that visitors can easily navigate to the titles that are within the page.
