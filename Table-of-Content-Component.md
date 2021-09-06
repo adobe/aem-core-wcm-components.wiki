@@ -105,7 +105,7 @@ h2. Blo    |  * Blo
 h4. Blu    |      * Blu
 
 --------------------------------
-6: Don't double-nest child items without a parent
+6: Don't double-nest child items
 
 h1. Bla    |  * Bla
 h3. Bli    |      * Bli
