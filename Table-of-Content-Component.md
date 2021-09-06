@@ -18,45 +18,57 @@ As an author, I want to insert a table of content to my page that lists all the 
 * Capability for the Carousel, Tabs and Accordion to automatically show potentially hidden element when navigating to it.
 * Same to function also when loading a page with the hash in the url: automatically show the corresponding Carousel, Tabs and Accordion element.
 
-# Examples
+# Nesting algorithm
+
+Nesting should function as a child-parent relationship where each item must have a top-level parent node, and where multiple nesting cannot happen .
+Items that have no parent like in example 3 should simply be nested once 
 
 ```
 --------------------------------
-Simple examples
---------------------------------
+1: Simple example
+
 h1. One    |  * One
 h2. Two    |      * Two
 h3. Three  |          * Three
 h4. Four   |              * Four
+
 --------------------------------
+2: Simple example
+
 h1. One    |  * One
 h2. Two    |      * Two
 h1. Three  |  * Three
 h2. Four   |      * Four
+
 --------------------------------
-Deal nicely with bad nesting
---------------------------------
-Ignore unused levels in-between:
+3: Ignore unused levels in-between
+
 h1. One    |  * One
 h3. Two    |      * Two
 h5. Three  |          * Three
 h6. Four   |              * Four
+
 --------------------------------
-Ignore unused levels at start:
+4: Ignore unused levels at start
+
 h3. One    |  * One
 h4. Two    |      * Two
 h3. Three  |  * Three
 h4. Four   |      * Four
+
 --------------------------------
-Further examples
+5: Nest items to their parents
+
+h4. One    |  * One
+h3. Two    |  * Two
+h2. Three  |  * Three
+h4. Four   |      * Four
+
 --------------------------------
-h1. One    |  * One
-h2. Two    |      * Two
-h1. Three  |  * Three
-h3. Four   |      * Four (don't insert an unused level in-between item "Three" and "Four")
---------------------------------
-h3. One    |  * One   (don't indent this as it has no parent)
-h2. Two    |  * Two   (don't indent this as it has no parent)
-h2. Three  |  * Three (don't indent this as it has no parent)
-h4. Four   |      * Four (indent this, but only once, as it has one parent)
+6: Nest items to their parents
+
+h3. One    |  * One
+h5. Two    |      * Two
+h4. Three  |      * Three
+h2. Four   |  * Four
 ```
