@@ -61,9 +61,9 @@ As an author, I want to insert a table of content to my page, so that visitors c
 
 # Include & Ignore Behavior
 
-When both options the include and ignore class names are specified, then the component should also be able to correctly consider nested include and ignore classes.
+Here are some examples for the behavior of the include and ignore class names properties that can be set in the design-dialog.
 
-Let's take an example, assuming the following markup:
+Let's assume the following markup:
 ```html
 <h1 class="cmp-title">Page title</h1>
 <div class="main">
@@ -86,7 +86,7 @@ Let's take an example, assuming the following markup:
 </div>
 ```
 
-Below are different configurations and how each should render the table of content for that markup.
+Below are different configurations, and how each should render the table of content for the above markup examle.
 
 **1. Include=_none_ and Ignore=_none_:**
 
