@@ -63,13 +63,13 @@ As an author, I want to insert a table of content to my page, so that visitors c
 # Model JSON
 
 The JSON model simply outputs the configuration properties as it cannot know how the titles have been rendered:
-* `:type`: The resource type of the component.
-* `id`: The HTML ID of the component.
-* `listType`: The list type (`ul` or `ol`) configured in the design dialog, or in the edit dialog, or default to `ul`.
-* `startLevel`: The start level configured in the design dialog, or in the edit dialog, or default to `1`.
-* `stopLevel`: The stop level configured in the design dialog, or in the edit dialog, or default to `6`.
-* `includeClasses`: The configured class names to include as an array of strings. If none configured, don't output this property in the JSON.
-* `ignoreClasses`: The configured class names to ignore as an array of strings. If none configured, don't output this property in the JSON.
+* `:type`: String representing the resource type of the component.
+* `id`: String representing the HTML ID of the component.
+* `listType`: String representing the list type (`"ul"` or `"ol"`) configured in the design dialog, or in the edit dialog, or default to `"ul"`.
+* `startLevel`: Number representing the start level configured in the design dialog, or in the edit dialog, or default to `1`.
+* `stopLevel`: Number representing the stop level configured in the design dialog, or in the edit dialog, or default to `6`.
+* `includeClasses`: Array of strings representing the configured class names to include. If none configured, don't output this property in the JSON.
+* `ignoreClasses`: Array of strings representing the configured class names to ignore. If none configured, don't output this property in the JSON.
 
 
 # Include & Ignore Behavior
