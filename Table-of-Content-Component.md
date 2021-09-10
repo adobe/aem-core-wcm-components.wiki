@@ -25,7 +25,7 @@ As an author, I want to insert a table of content to my page, so that visitors c
 
 # Known Limitations
 
-* At least in the initial version, the other container components like Carousel, Tabs and Accordion will not be able to automatically navigate to the title items that they might contain when the visitor navigates to them.
+* At least in the initial version, container components like Carousel, Tabs and Accordion will not yet be able to automatically navigate to the title items that they might contain when the visitor wants to navigate to them.
 
 # Dialog
 
@@ -39,9 +39,11 @@ As an author, I want to insert a table of content to my page, so that visitors c
   Drop-down with options "1"-"6", defaulting to "1".\
   Option is hidden when the corresponding design configuration is not set to "no restriction".
 * "**Title stop level**" label, with info popup "The maximum title level to report in the table of content.".
-"\\
+"\
   Drop-down with options "1"-"6", defaulting to "6".\
   Option is hidden when corresponding design configuration is not set to "no restriction".
+* "ID" label, with info popup "HTML ID attribute to apply to the component.".\
+  Text field that works as for other components that have an ID property.
 
 ## Design Dialog
 
@@ -57,6 +59,18 @@ As an author, I want to insert a table of content to my page, so that visitors c
     * "**Ignore class names**" label, with info popup "If set, titles with those class names, or contained within elements of the indicated class names will be ignored."\
       Multi-list of text inputs.
 * "**Styles**" tab with options as for any other core component.
+
+# Model JSON
+
+The JSON model simply outputs the configuration properties as it cannot know how the titles have been rendered:
+* `:type`: The resource type of the component.
+* `id`: The HTML ID of the component.
+* `listType`: The list type (`ul` or `ol`) configured in the design dialog, or in the edit dialog, or default to `ul`.
+* `startLevel`: The start level configured in the design dialog, or in the edit dialog, or default to `1`.
+* `stopLevel`: The stop level configured in the design dialog, or in the edit dialog, or default to `6`.
+* `includeClasses`: The configured class names to include as an array of strings. If none configured, don't output this property in the JSON.
+* `ignoreClasses`: The configured class names to ignore as an array of strings. If none configured, don't output this property in the JSON.
+
 
 # Include & Ignore Behavior
 
