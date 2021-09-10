@@ -23,7 +23,7 @@ As an author, I want to insert a table of content to my page, so that visitors c
     * It must not slow down the first byte sent to the browser.
     * Any HTML rewriter must not block the output, or at least not until the placeholder of the TOC component is reached on the page.
 
-# Known Limitations
+## Known Limitations
 
 * At least in the initial version, container components like Carousel, Tabs and Accordion will not yet be able to automatically navigate to the title items that they might contain when the visitor wants to navigate to them.
 
