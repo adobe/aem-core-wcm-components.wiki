@@ -42,7 +42,7 @@ As an author, I want to insert a table of content to my page, so that visitors c
 "\
   Drop-down with options "1"-"6", defaulting to "6".\
   Option is hidden when corresponding design configuration is not set to "no restriction".
-* "ID" label, with info popup "HTML ID attribute to apply to the component.".\
+* "**ID**" label, with info popup "HTML ID attribute to apply to the component.".\
   Text field that works as for other components that have an ID property.
 
 ## Design Dialog
