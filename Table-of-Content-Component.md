@@ -17,15 +17,15 @@ As an author, I want to insert a table of content to my page, so that visitors c
     * Capability to choose how to render the list (unordered list - the default, or ordered list).
     * Capability to restrict the start level (default being 1) and the end level (default being 6) of the titles listed.
     * Capability to restrict which title elements are to be listed based on their CSS class names, or of the class name of the elements containing them.
-* Other components that must function with the TOC component:
-    * Capability for the Carousel, Tabs and Accordion to automatically show potentially hidden element when navigating to it.
-    * Same to function also when loading a page with the hash in the url: automatically show the corresponding Carousel, Tabs and Accordion element.
 * The component must not impact page speed in any substantial ways:
     * It must not rely on JavaScript that might slow down the page in any way.
     * It must avoid any cumulative layout shifts that could be introduced by client-side rendering.
     * It must not slow down the first byte sent to the browser.
     * Any HTML rewriter must not block the output, or at least not until the placeholder of the TOC component is reached on the page.
 
+# Known Limitations
+
+* At least in the initial version, the other container components like Carousel, Tabs and Accordion will not be able to automatically navigate to the title items that they might contain when the visitor navigates to them.
 
 # Dialog
 
