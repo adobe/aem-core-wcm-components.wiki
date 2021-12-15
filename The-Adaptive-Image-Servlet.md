@@ -44,6 +44,9 @@ Conditional requests via the `Last-Modified` header are supported by the Adaptiv
 
 [The AEM Project Archetype](https://docs.adobe.com/content/help/en/experience-manager-core-components/using/developing/archetype/overview.html)'s sample Dispatcher configuration already contains this configuration.
 
+## Picking Renditions
+The Adaptive Image Servlet will try to pick the best rendition for the requested image size and type. It's recommended that DAM renditions and Image component allowed widths are defined in sync so that the Adaptive Image Servlet does as little processing as possible. This will improve performance and avoid some images not being correctly processed by the underlying image processing library.
+
 ----
 <a name="core-image-component">1</a> - all Core Image Component's resource types (`core/wcm/components/image/v1/image`,
 `core/wcm/components/image/v2/image`) inherit from this resource type
