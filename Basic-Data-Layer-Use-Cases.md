@@ -5,7 +5,7 @@ These values are typically collected on all page loads to identify the content a
 * Content Identification:
   * event: this should load with "cmp:show"
   * page name
-  * server (dispatcher name)
+  * server (eg: dispatcher name)
   * directory level 1
   * directory level 2
   * directory level 3
@@ -24,6 +24,7 @@ These values are typically collected on all page loads to identify the content a
   * previewMode (eg: true/false)
 
 # Specific Use Cases
+Typically, these values are being tracked for page events happening after the initial page load, like displaying search results or interacting with forms.
 * Internal Search:
   * event: we need a custom event since search results typically load after "cmp:show"
   * Search keyword
@@ -35,6 +36,20 @@ These values are typically collected on all page loads to identify the content a
     * form error (when error message is displayed)
   * form name
   * form error message (concatenated list with delimiter)
+* PDF Viewer (using the PDF Viewer component)
+  * event:
+    * PDF View
+    * PDF Download
+  * PDF Name
+* Dynamic Media (Videos)
+  * event:
+    * video loaded
+    * video start
+    * video complete
+    * video paused
+  * Video name (eg: filename.mpg4)
+  * Video title (eg: my video title)
+  * Video duration
 * Activity Map:
   * Not part of the data layer, since Activity Map use the next div id where your link click occurs to collect the Region name
   * Core Components should allow to provide an custom Activity Map Region ID, so that link tracking by region can be automated
