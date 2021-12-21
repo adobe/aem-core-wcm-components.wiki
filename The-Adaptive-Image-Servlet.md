@@ -39,6 +39,8 @@ image resource; the value is a Boolean;
 image resource; the value is a Boolean;
 5. resizing - based on the `width` request selector defined above
 
+For SVG and GIF extensions no operations are performed as SVGs are intrinsically scalable and GIFs could be animated.
+
 ## Conditional Requests
 Conditional requests via the `Last-Modified` header are supported by the Adaptive Image Servlet, but the caching of the `Last-Modified` header [needs to be enabled in the Dispatcher](https://docs.adobe.com/content/help/en/experience-manager-dispatcher/using/configuring/dispatcher-configuration.html#caching-http-response-headers).
 
