@@ -1,6 +1,6 @@
 ## What
 
-This is about enhancing the Core Components's use of the [Adobe Client Data Layer](https://github.com/adobe/adobe-client-data-layer) (ACDL) to simplify the integration with analytics and tracking solutions (such as Adobe Analytics and Adobe Target for example). To clarify, this is about changing how the Core Components use and hydrate the ACDL with data, but not about changing the ACDL script itself, which works really well.
+This is about enhancing the Core Components's use of the [Adobe Client Data Layer](https://github.com/adobe/adobe-client-data-layer) (ACDL) to simplify the integration with analytics and tracking solutions (such as Adobe Analytics and Adobe Target for example). To clarify, this is about changing how the Core Components use and hydrate the ACDL with data, but not about changing the ACDL script itself, which works really well. The idea is to make the data hydrated by the Core Components more configurable, so that Adobe has a way to improve the data format of the components, while retaining compatibility with customers relying on the current data format.
 
 ## Why
 
