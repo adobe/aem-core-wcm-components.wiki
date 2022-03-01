@@ -1,18 +1,18 @@
 ## What
 
-This is about enhancing the Core Components's use of the [Adobe Client Data Layer](https://github.com/adobe/adobe-client-data-layer) (ACDL) to simplify the integration with analytics and tracking solutions (such as Adobe Analytics and Adobe Target for example). To clarify, this is about changing how the Core Components use and hydrate the ACDL with data, but not about changing the ACDL script itself, which works really well. The idea is to make the data hydrated by the Core Components more configurable, so that Adobe has a way to improve the data format of the components, while retaining compatibility with customers relying on the current data format.
+This is about making configurable the data that the Core Components expose in the [Adobe Client Data Layer](https://github.com/adobe/adobe-client-data-layer) (ACDL). The objective is to allow for improving the data format so that it simplifies integrations with analytics and tracking solutions such as Adobe Analytics and Adobe Target, but so that it also doesn't break implementations that rely on the current data format. This configuration would allow to control how the Core Components hydrate the ACDL with data, but it would not change the ACDL script itself.
 
 ## Why
 
-The objective of the Core Components in general is to accelerate the time-to-value of sites, meaning that these components aim to rapidly deliver tangible value from newly created sites and to lower subsequent maintenance effort. The value that a site provides to visitors however only can be noticed by the site owner with some means of measurement, which is why the capability to integrate with analytics solutions is instrumental for time-to-value. In order to achieve that, the Core Components use the ACDL to offer an out-of-the-box data API that tracking solutions can use. In addition to simplifying analytics integrations, the data API also greatly benefits other integrations that require some page data, such as targeting solutions.
+The objective of the Core Components in general is to accelerate the time-to-value of sites, aiming to deliver a rapid and tangible value from newly created sites, and to lower subsequent maintenance effort. The value that a site provides to visitors however only can be perceived by the site owners if they are given some means to measure it, which is why the capability to integrate with analytics solutions is instrumental for time-to-value. In order to achieve that, the Core Components use the ACDL to offer an out-of-the-box data API that tracking solutions can use. In addition to simplifying analytics integrations, the data API also greatly benefits other integrations that require page data, such as targeting solutions.
+
+The reason the data format exposed by the Core Components must be made configurable is because the current data format has important issues that strongly impede the aimed objective. The next section provides a detailed description of these issues.
 
 ## Top issues
 
-The current ACDL implementation of the Core Components has shown to have a few limitations that are greatly impeding the aimed objective:
-
 ### 1. Page properties are not directly accessible
 
-Currently, the biggest hurdle preventing Core Component implementors from using the provided data layer is that the page properties are stored on an object that doesn't have a stable name: the name of the page object corresponds to the HTML ID of the page, which is unique to every page.
+Currently, the biggest hurdle preventing Core Component implementors from using the data layer as provided is that the page properties are stored on an object that doesn't have a stable name: the name of the page object corresponds to the HTML ID of the page, which is unique to every page.
 
 This is how complex it can currently get to reliably access the page object from the Core Components:
 ```
@@ -30,9 +30,9 @@ var pageData = adobeDataLayer.getState("page");
 console.log(pageData);
 ```
 
-The current pattern was chosen in order to be consistent with other the components on the page. However, the page object is a singleton (an object that is only instantiated once), so a unique ID to access it is not required. Since the page properties are by far the most used properties for any implementation, this issue is considerably impeding the value and the usage of data layer.
+The current pattern was chosen in order to be consistent with other the components on the page. However, the page object is a singleton (an object that is only instantiated once), so a unique ID to access it is not required. Since the page object contains the properties that are by far the most used for any implementation, this issue is considerably impeding the value and the usage of data layer.
 
-Changing this would be a breaking change, which could be solved with new component versions, but introducing a breaking change also is defeating the very purpose of the data layer, which is to provide integrations with a stable API to access the page data. The best option therefore would be to make this page key configurable, so that implementors can choose whether they want the page data directly beneath the page object, in a custom object name, or like it is currently on the page ID.
+Changing this would be breaking existing implementations, which could be solved with applying the change on a new component version. However, introducing a breaking change is defeating the very purpose of the data layer, which is to provide integrations with a stable API to access the page data. The best option therefore would be to make name of the page object configurable, so that implementors can choose whether they want the page data directly beneath the page object, in a custom object name, or like it is currently on the page ID.
 
 ### 2. Events don't include the component properties
 
@@ -53,7 +53,7 @@ adobeDataLayer.addEventListener("cmp:show", function(eventData) {
 });
 ```
 
-While the difference in complexity between how it is and how it should be isn't as dramatic for the event data than for the page data, being able to access the event data without calling `getState` would substantially simplify the use of tag management solutions (such as Adobe Launch for example). This change would allow such solutions to configure the tracking of events directly, without requiring to write custom tracking scripts anymore.
+While the the current state doesn't look that bad in that case, being able to access the component data directly on events without having to call `getState` does substantially simplify the use of tag management solutions (such as Adobe Launch for example). The current state makes custom tracking scripts systematically required, while direct access to component data in most cases allows to configure the tracking of events without any scripts, by just using the UI of the tag management solution.
 
 Changing this could be done without causing compatibility issues if the event provides both properties: on the `eventInfo` payload, the `component` data can be provided in addition to the component `path`. Providing both probably wouldn't cause any noticeable overhead.
 
@@ -126,3 +126,4 @@ In the front-end module that is deployed via the front-end pipeline, a file name
     }
 }
 ```
+
