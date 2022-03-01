@@ -98,29 +98,24 @@ In the front-end module that is deployed via the front-end pipeline, a file name
             "type": "core/wcm/components/page/v2/page",
             "path": "page",
             "properties": {
-                "@type": "getExportedType",
-                "dc:title": "getTitle",
-                "dc:description": "getDescription",
-                "repo:modifyDate": "getLastModifiedDate",
-                "repo:path": "getUrl"
+                "my:type": "${page.type}",
+                "my:path": "${page.url}",
+                "my:title": "${page.title}",
+                "my:description": "${page.description}",
+                "my:modifyDate": "${page.lastModifiedDate}"
             }
         },
         "image": {
             "type": "apps/core/wcm/components/image/v3/image",
-            "path": "component.{ID}",
+            "path": "component.${image.id}",
             "properties": {
-                "@type": "getExportedType",
-                "repo:modifyDate": "getLastModifiedDate",
-                "image": "getAssetData"
-            }
-        },
-        "assetData": {
-            "type": "assetData",
-            "properties": {
-                "@type": "getMimeType",
-                "repo:id": "getId",
-                "repo:modifyDate": "getLastModifiedDate",
-                "repo:path": "getUrl"
+                "my:type": "${image.type}",
+                "my:modifyDate": "${image.lastModifiedDate}",
+                "my:asset": {
+                    "my:type": "${image.assetData.mimeType}",
+                    "my:path": "${image.assetData.url}",
+                    "my:modifyDate": "${image.assetData.lastModifiedDate}"
+                }
             }
         }
     }
