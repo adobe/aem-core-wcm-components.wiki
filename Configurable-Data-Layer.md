@@ -63,7 +63,7 @@ The third biggest complaint from implementors is that the Core Components hydrat
 
 Customers would have a much leaner use of the data layer if a configuration allowed them to control which components should be enabled in the data layer, and which properties they expose under what name.
 
-## Proposed enhancement
+## Proposed solution
 
 ### User Story
 
@@ -83,7 +83,7 @@ As a front-end developer, I want to be able to configure what component data is 
 8. The [Project Archetype](https://github.com/adobe/aem-project-archetype/) must provide a simplified configuration fixes the top issues (page properties not being directly accessible).
 9. The events fired by the Core Components must always include the component data under `eventData.eventInfo.component`.
 
-## Proposed implementation
+### Developer experience
 
 A [Sling context-aware configuration](https://sling.apache.org/documentation/bundles/context-aware-configuration/context-aware-configuration.html) is suggested to satisfy the requirements 1 and 2.
 
