@@ -77,7 +77,7 @@ As a front-end developer, I want to be able to configure what component data is 
 4. The configuration must define what components are available in the data layer.
 5. The configuration must define at what path the components are made available.
    * under a fixed path (examples: `page`, `page.cmp`, `my-page`).
-   * under a path that contains the component ID (examples: `page.{ID}`, `component.{ID}`, `namespace.test.{ID}`)
+   * under a path that contains the component ID (examples: `page.${id}`, `component.${id}`, `mynamespace.mypage.${id}`)
 6. The configuration must define what data the components expose, and under which property names.
 7. AEM must provide a default configuration that remains compatible with the current implementation.
 8. The [Project Archetype](https://github.com/adobe/aem-project-archetype/) must provide a simplified configuration fixes the top issues (page properties not being directly accessible).
