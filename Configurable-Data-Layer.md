@@ -65,7 +65,7 @@ Customers would have a much leaner use of the data layer if a configuration allo
 
 ## Proposed solution
 
-### User Story
+### User story
 
 As a front-end developer, I want to be able to configure what component data is exposed in the data layer, and how it is exposed, so that my data tracking integrations are simple and lean.
 
