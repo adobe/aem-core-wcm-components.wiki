@@ -87,9 +87,11 @@ As a front-end developer, I want to be able to configure what component data is 
 
 A [Sling context-aware configuration](https://sling.apache.org/documentation/bundles/context-aware-configuration/context-aware-configuration.html) is suggested to satisfy the requirements 1 and 2.
 
-A capability to update the context-aware configuration via a file deployed through the [Cloud Manager Front-End Pipeline](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/cicd-pipelines/introduction-ci-cd-pipelines.html?lang=en#front-end) is suggested to satisfy the requirements 3. This would however be limited to Cloud Service, but creating a specific UI to edit this configration would inflate the scope of this effort beyond what is possible. The [wcm.io Configuration Editor](https://wcm.io/caconfig/editor/) might be able to used for on-prem customers, as well as for Cloud Service in case a UI is required.
+A capability to update the context-aware configuration via a file deployed through the [Cloud Manager Front-End Pipeline](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/implementing/using-cloud-manager/cicd-pipelines/introduction-ci-cd-pipelines.html?lang=en#front-end) is suggested to satisfy the requirements 3. This would however be limited to Cloud Service, but creating a specific UI to edit this configuration would inflate the scope of this effort beyond what is possible. The [wcm.io Configuration Editor](https://wcm.io/caconfig/editor/) might be able to used for 6.5 customers, as well as for Cloud Service in case a UI is required.
 
-In the front-end module that is deployed via the front-end pipeline, a file named `configs/data-layer.json` would allow to configure something roughly along the lines of the example below, and update the `/conf/SITENAME/sling:configs/com.adobe.cq.wcm.core.components.internal.DataLayerConfig` node structure correspondingly:
+So, in the front-end module that is deployed via the front-end pipeline, a file named for example `configs/data-layer.json` would allow to update the `/conf/SITENAME/sling:configs/com.adobe.cq.wcm.core.components.internal.DataLayerConfig` node structure correspondingly.
+
+To satisfy the requirements 4, 5 and 6, a configuration format roughly along the lines of the example below would allow to control which components are available in the data layer, as well as the properties that they provide under which path and property name:
 ```
 {
     "enabled": true,
