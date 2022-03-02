@@ -53,7 +53,7 @@ adobeDataLayer.addEventListener("cmp:show", function(eventData) {
 });
 ```
 
-While the the current state doesn't look that bad in that case, being able to access the component data directly on events without having to call `getState` does substantially simplify the use of tag management solutions (such as Adobe Launch for example). The current state makes custom tracking scripts systematically required, while direct access to component data in most cases allows to configure the tracking of events without any scripts, by just using the UI of the tag management solution.
+While the the current state doesn't look that bad in that case, being able to access the component data directly on events without having to call `getState` does substantially simplify the use of tag management solutions (such as Adobe Launch for example). The current state makes writing custom tracking scripts systematically required, while direct access to component data allows in most cases to configure the tracking of events without by just using the UI of the tag management solution (no code).
 
 Changing this could be done without causing compatibility issues if the event provides both properties: on the `eventInfo` payload, the `component` data can be provided in addition to the component `path`. Providing both probably wouldn't cause any noticeable overhead.
 
