@@ -1,6 +1,5 @@
 #### Project and Community
 
-* [Roadmap](home)
 * [Contributing](https://github.com/adobe/aem-core-wcm-components/blob/master/CONTRIBUTING.md)
 
 #### Developer Guides
