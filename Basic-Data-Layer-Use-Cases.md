@@ -42,6 +42,7 @@ Typically, these values are being tracked for page events happening after the in
     * PDF Download
   * PDF Name
 * Dynamic Media (Videos)
+  * note: there is an Tag Extension, "Dynamic Media Viewer", but it would be better if listening to all events were standardized
   * event:
     * video loaded
     * video start
