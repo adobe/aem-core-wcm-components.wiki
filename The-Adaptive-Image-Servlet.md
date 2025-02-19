@@ -6,6 +6,8 @@ An image is a `Resource` with the `sling:resourceType` property set to `core/wcm
 from it <sup>[1](#core-image-component)</sup>, with either a `fileReference` property, pointing to a DAM asset, or a `file` `nt:file`
 subnode, that was uploaded directly to the component node.
 
+**Warning:** For performance reasons it is highly recommend to store images in DAM and use web-optimized image delivery (WOID). Storing images directly under the component node is intended for occasional usage and does not allow WOID or leveraging the DAM renditions to reduce processing in the `AdaptiveImageServlet` and can result in performance issues.
+
 ## Servlet properties
 Out of the box, the `AdaptiveImageServlet` comes with the following configurations:
 
